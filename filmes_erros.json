@@ -136,6 +136,14 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-11-29T22:36:45+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-mahavatar-narsimha-2025-legendado.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
@@ -160,25 +168,25 @@
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
       "robo": "filmes",
-      "quando": "2026-11-29T22:26:32+00:00",
-      "duracao_min": 10.0
+      "quando": "2026-11-29T22:37:30+00:00",
+      "duracao_min": 9.9
     },
     "acumulado": {
-      "requisicoes": 603,
-      "ok": 586,
-      "429": 17,
+      "requisicoes": 637,
+      "ok": 619,
+      "429": 18,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 17,
+      "falhas_definitivas": 18,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 17,
-      "proxy_hit": 17,
-      "pausas_evitadas": 1675,
+      "proxy_fallback": 18,
+      "proxy_hit": 18,
+      "pausas_evitadas": 1774,
       "http_realizados": 8,
-      "playwright_skip": 41,
-      "proxmint_listas": 17,
+      "playwright_skip": 42,
+      "proxmint_listas": 18,
       "link_em_a_href": 6,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 1,
