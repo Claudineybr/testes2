@@ -2,28 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-11-23T07:38:33+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "seguidos": 1
-    },
-    {
-      "quando": "2026-11-23T07:39:59+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep01.html",
-      "novo": "dead_like_me_t01ep01.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x1.mp4"
-    },
-    {
-      "quando": "2026-11-23T07:40:20+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp1e02.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2026-11-23T07:50:20+00:00",
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp1e02.html",
@@ -4732,52 +4710,74 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/08/inix-minha-vida-com-familia-walter-tp2e01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-11-29T10:57:33+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2026/03/inix-armazem-13-tp4ep20.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-11-29T10:58:44+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e12.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-11-29T11:08:50+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e12.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 70,
-      "ok": 44,
-      "429": 6,
+      "requisicoes": 59,
+      "ok": 36,
+      "429": 2,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 6,
+      "falhas_definitivas": 2,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 6,
-      "proxy_hit": 5,
-      "proxmint_listas": 6,
+      "proxy_fallback": 2,
+      "proxy_hit": 1,
+      "proxmint_listas": 2,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 13,
-      "playwright_skip": 0,
-      "episodios_tp_encontrados": 24,
+      "http_necessario": 5,
+      "playwright_skip": 4,
+      "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-11-29T02:51:24+00:00",
-      "duracao_min": 26.3
+      "quando": "2026-11-29T11:08:50+00:00",
+      "duracao_min": 21.6
     },
     "acumulado": {
-      "requisicoes": 2920,
-      "ok": 1422,
-      "429": 170,
+      "requisicoes": 2979,
+      "ok": 1458,
+      "429": 172,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 170,
+      "falhas_definitivas": 172,
       "html_invalido": 0,
       "serie_inconsistente": 84,
       "conflitos": 117,
-      "proxy_fallback": 170,
-      "proxy_hit": 105,
-      "proxmint_listas": 170,
+      "proxy_fallback": 172,
+      "proxy_hit": 106,
+      "proxmint_listas": 172,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6863,
       "feed_hit": 0,
-      "http_necessario": 375,
-      "playwright_skip": 177,
+      "http_necessario": 380,
+      "playwright_skip": 181,
       "episodios_tp_encontrados": 19342
     }
   }
