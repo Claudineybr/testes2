@@ -176,6 +176,30 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-11-29T23:56:47+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-marcas-do-passado-2022.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-11-29T23:57:34+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-sequestro-1971-2024.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-11-29T23:59:18+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-doente-de-amor-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
@@ -195,32 +219,32 @@
       "http_realizados": 0,
       "playwright_skip": 5,
       "proxmint_listas": 3,
-      "link_em_a_href": 2,
-      "link_convertido_w2embed": 0,
+      "link_em_a_href": 1,
+      "link_convertido_w2embed": 1,
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
       "robo": "filmes",
-      "quando": "2026-11-29T23:46:32+00:00",
+      "quando": "2026-11-30T00:00:19+00:00",
       "duracao_min": 12.7
     },
     "acumulado": {
-      "requisicoes": 847,
-      "ok": 825,
-      "429": 22,
+      "requisicoes": 887,
+      "ok": 862,
+      "429": 25,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 22,
+      "falhas_definitivas": 25,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 22,
-      "proxy_hit": 22,
-      "pausas_evitadas": 2363,
+      "proxy_fallback": 25,
+      "proxy_hit": 25,
+      "pausas_evitadas": 2462,
       "http_realizados": 13,
-      "playwright_skip": 56,
-      "proxmint_listas": 22,
-      "link_em_a_href": 13,
-      "link_convertido_w2embed": 0,
+      "playwright_skip": 61,
+      "proxmint_listas": 25,
+      "link_em_a_href": 14,
+      "link_convertido_w2embed": 1,
       "multifilme_paginas": 1,
       "multifilme_arquivos": 0
     }
