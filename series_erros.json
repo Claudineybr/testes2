@@ -2,33 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-11-30T03:45:50+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/05/inix-ash-vs-evil-dead-2015.html",
-      "href": "https://viniseries3.blogspot.com/2025/05/inix-tp1e05_6.html",
-      "numero_href": 5,
-      "numero_texto": 3,
-      "texto": "Episódio 3 - Livros do Além"
-    },
-    {
-      "quando": "2026-11-30T03:47:45+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/05/s.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp1e08_25.html",
-      "numero_href": 8,
-      "numero_texto": 9,
-      "texto": "Episódio 9 - Ponto Cego"
-    },
-    {
-      "quando": "2026-11-30T03:47:45+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/05/s.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp1e08_25.html",
-      "numero_href": 8,
-      "numero_texto": 9,
-      "texto": "Episódio 9 - Ponto Cego"
-    },
-    {
       "quando": "2026-11-30T03:48:09+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
@@ -4767,52 +4740,74 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e12_14.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-11-30T10:20:19+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e06_23.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-11-30T10:21:07+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-11-30T10:31:07+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 54,
-      "ok": 33,
-      "429": 1,
+      "requisicoes": 56,
+      "ok": 34,
+      "429": 2,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 2,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
-      "proxy_hit": 0,
-      "proxmint_listas": 1,
+      "proxy_fallback": 2,
+      "proxy_hit": 1,
+      "proxmint_listas": 2,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 1,
-      "playwright_skip": 0,
+      "http_necessario": 3,
+      "playwright_skip": 2,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-11-30T10:04:37+00:00",
-      "duracao_min": 19.4
+      "quando": "2026-11-30T10:31:07+00:00",
+      "duracao_min": 20.4
     },
     "acumulado": {
-      "requisicoes": 1917,
-      "ok": 1082,
-      "429": 151,
+      "requisicoes": 1973,
+      "ok": 1116,
+      "429": 153,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 151,
+      "falhas_definitivas": 153,
       "html_invalido": 0,
       "serie_inconsistente": 84,
       "conflitos": 110,
-      "proxy_fallback": 151,
-      "proxy_hit": 117,
-      "proxmint_listas": 151,
+      "proxy_fallback": 153,
+      "proxy_hit": 118,
+      "proxmint_listas": 153,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6838,
       "feed_hit": 0,
-      "http_necessario": 516,
-      "playwright_skip": 368,
+      "http_necessario": 519,
+      "playwright_skip": 370,
       "episodios_tp_encontrados": 20228
     }
   }
