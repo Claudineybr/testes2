@@ -5,24 +5,6 @@
       "quando": "2026-11-30T03:48:09+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp2e08_4.html",
-      "numero_href": 8,
-      "numero_texto": 9,
-      "texto": "Episódio 9 - Aquele com o Pai da Phoebe"
-    },
-    {
-      "quando": "2026-11-30T03:48:09+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp2e09_4.html",
-      "numero_href": 9,
-      "numero_texto": 10,
-      "texto": "Episódio 10 - Aquele com o Russ"
-    },
-    {
-      "quando": "2026-11-30T03:48:09+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
       "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp2e10_4.html",
       "numero_href": 10,
       "numero_texto": 11,
@@ -4754,6 +4736,20 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20_13.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-03T15:21:18+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20_13.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-03T15:29:08+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20_13.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4778,27 +4774,27 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-02T12:28:23+00:00",
+      "quando": "2026-12-03T15:29:08+00:00",
       "duracao_min": 17.0
     },
     "acumulado": {
-      "requisicoes": 2157,
-      "ok": 1258,
-      "429": 155,
+      "requisicoes": 2210,
+      "ok": 1290,
+      "429": 156,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 155,
+      "falhas_definitivas": 156,
       "html_invalido": 0,
       "serie_inconsistente": 84,
       "conflitos": 110,
-      "proxy_fallback": 155,
+      "proxy_fallback": 156,
       "proxy_hit": 118,
-      "proxmint_listas": 155,
+      "proxmint_listas": 156,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6838,
       "feed_hit": 0,
-      "http_necessario": 567,
+      "http_necessario": 568,
       "playwright_skip": 416,
       "episodios_tp_encontrados": 20228
     }
