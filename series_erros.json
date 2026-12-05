@@ -5,24 +5,6 @@
       "quando": "2026-11-30T03:48:09+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp2e22.html",
-      "numero_href": 22,
-      "numero_texto": 23,
-      "texto": "Episódio 23 - Aquele da Catapora"
-    },
-    {
-      "quando": "2026-11-30T03:48:09+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp2e23.html",
-      "numero_href": 23,
-      "numero_texto": 24,
-      "texto": "Episódio 24 - Aquele com o Casamento do Barry e da Mindy"
-    },
-    {
-      "quando": "2026-11-30T03:48:09+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
       "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp3e17_5.html",
       "numero_href": 17,
       "numero_texto": 18,
@@ -4728,12 +4710,26 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep06.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-05T23:32:55+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-05T23:40:52+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 53,
-      "ok": 32,
+      "requisicoes": 55,
+      "ok": 34,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -4748,32 +4744,32 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 1,
-      "playwright_skip": 0,
+      "http_necessario": 3,
+      "playwright_skip": 2,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-05T17:40:00+00:00",
-      "duracao_min": 17.0
+      "quando": "2026-12-05T23:40:53+00:00",
+      "duracao_min": 17.9
     },
     "acumulado": {
-      "requisicoes": 2515,
-      "ok": 1488,
-      "429": 163,
+      "requisicoes": 2570,
+      "ok": 1522,
+      "429": 164,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 163,
+      "falhas_definitivas": 164,
       "html_invalido": 0,
       "serie_inconsistente": 84,
       "conflitos": 110,
-      "proxy_fallback": 163,
+      "proxy_fallback": 164,
       "proxy_hit": 120,
-      "proxmint_listas": 163,
+      "proxmint_listas": 164,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6838,
       "feed_hit": 0,
-      "http_necessario": 611,
-      "playwright_skip": 454,
+      "http_necessario": 614,
+      "playwright_skip": 456,
       "episodios_tp_encontrados": 20228
     }
   }
