@@ -5,24 +5,6 @@
       "quando": "2026-11-30T03:48:09+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp2e20.html",
-      "numero_href": 20,
-      "numero_texto": 21,
-      "texto": "Episódio 21 - Aquele com os Encrenqueiros"
-    },
-    {
-      "quando": "2026-11-30T03:48:09+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp2e21.html",
-      "numero_href": 21,
-      "numero_texto": 22,
-      "texto": "Episódio 22 - Aquele com as Duas Festas"
-    },
-    {
-      "quando": "2026-11-30T03:48:09+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
       "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp2e22.html",
       "numero_href": 22,
       "numero_texto": 23,
@@ -4732,12 +4714,26 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep06.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-05T17:32:07+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep06.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-05T17:40:00+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep06.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 54,
-      "ok": 33,
+      "requisicoes": 53,
+      "ok": 32,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -4752,31 +4748,31 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 2,
-      "playwright_skip": 1,
+      "http_necessario": 1,
+      "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-05T08:36:51+00:00",
-      "duracao_min": 17.4
+      "quando": "2026-12-05T17:40:00+00:00",
+      "duracao_min": 17.0
     },
     "acumulado": {
-      "requisicoes": 2462,
-      "ok": 1456,
-      "429": 162,
+      "requisicoes": 2515,
+      "ok": 1488,
+      "429": 163,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 162,
+      "falhas_definitivas": 163,
       "html_invalido": 0,
       "serie_inconsistente": 84,
       "conflitos": 110,
-      "proxy_fallback": 162,
+      "proxy_fallback": 163,
       "proxy_hit": 120,
-      "proxmint_listas": 162,
+      "proxmint_listas": 163,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6838,
       "feed_hit": 0,
-      "http_necessario": 610,
+      "http_necessario": 611,
       "playwright_skip": 454,
       "episodios_tp_encontrados": 20228
     }
