@@ -5,24 +5,6 @@
       "quando": "2026-11-30T03:48:09+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp2e05_4.html",
-      "numero_href": 5,
-      "numero_texto": 6,
-      "texto": "Episódio 6 - Aquele com o Bebê no Ônibus"
-    },
-    {
-      "quando": "2026-11-30T03:48:09+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp2e06_4.html",
-      "numero_href": 6,
-      "numero_texto": 7,
-      "texto": "Episódio 7 - Aquele em que Ross Fica Sabendo"
-    },
-    {
-      "quando": "2026-11-30T03:48:09+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
       "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp2e07_4.html",
       "numero_href": 7,
       "numero_texto": 8,
@@ -4720,12 +4702,26 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-06T13:58:17+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-06T14:06:11+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 55,
-      "ok": 34,
+      "requisicoes": 53,
+      "ok": 32,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -4740,31 +4736,31 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 3,
-      "playwright_skip": 2,
+      "http_necessario": 1,
+      "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-06T04:26:43+00:00",
-      "duracao_min": 17.8
+      "quando": "2026-12-06T14:06:11+00:00",
+      "duracao_min": 17.1
     },
     "acumulado": {
-      "requisicoes": 2625,
-      "ok": 1556,
-      "429": 165,
+      "requisicoes": 2678,
+      "ok": 1588,
+      "429": 166,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 165,
+      "falhas_definitivas": 166,
       "html_invalido": 0,
       "serie_inconsistente": 84,
       "conflitos": 110,
-      "proxy_fallback": 165,
+      "proxy_fallback": 166,
       "proxy_hit": 120,
-      "proxmint_listas": 165,
+      "proxmint_listas": 166,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6838,
       "feed_hit": 0,
-      "http_necessario": 617,
+      "http_necessario": 618,
       "playwright_skip": 458,
       "episodios_tp_encontrados": 20228
     }
