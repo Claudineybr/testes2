@@ -5,24 +5,6 @@
       "quando": "2026-11-30T03:48:09+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp3e17_5.html",
-      "numero_href": 17,
-      "numero_texto": 18,
-      "texto": "Episódio 18 - Aquele com a Fita de Hipnose"
-    },
-    {
-      "quando": "2026-11-30T03:48:09+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp2e04_7.html",
-      "numero_href": 4,
-      "numero_texto": 5,
-      "texto": "Episódio 5 - Aquele dos Cinco Bifes e uma Berinjela"
-    },
-    {
-      "quando": "2026-11-30T03:48:09+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/05/blog-post.html",
       "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp2e05_4.html",
       "numero_href": 5,
       "numero_texto": 6,
@@ -4724,6 +4706,20 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-06T04:18:49+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-06T04:26:43+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4748,28 +4744,28 @@
       "playwright_skip": 2,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-05T23:40:53+00:00",
-      "duracao_min": 17.9
+      "quando": "2026-12-06T04:26:43+00:00",
+      "duracao_min": 17.8
     },
     "acumulado": {
-      "requisicoes": 2570,
-      "ok": 1522,
-      "429": 164,
+      "requisicoes": 2625,
+      "ok": 1556,
+      "429": 165,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 164,
+      "falhas_definitivas": 165,
       "html_invalido": 0,
       "serie_inconsistente": 84,
       "conflitos": 110,
-      "proxy_fallback": 164,
+      "proxy_fallback": 165,
       "proxy_hit": 120,
-      "proxmint_listas": 164,
+      "proxmint_listas": 165,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6838,
       "feed_hit": 0,
-      "http_necessario": 614,
-      "playwright_skip": 456,
+      "http_necessario": 617,
+      "playwright_skip": 458,
       "episodios_tp_encontrados": 20228
     }
   }
