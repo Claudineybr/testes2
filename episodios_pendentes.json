@@ -1,69 +1,5 @@
 [
   {
-    "arquivo": "bom_dia_veronica_t01ep08.html",
-    "stem": "bom_dia_veronica_t01ep08",
-    "nome_json": "Bom Dia Verônica. - T1E8 – Episódio 8 - 🍿Clau",
-    "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
-    "capa": "https://image.tmdb.org/t/p/original/PLn7oAPyQa1zGlHhgU3ApUAyZj.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "bom_dia_veronica_t02ep01.html",
-    "stem": "bom_dia_veronica_t02ep01",
-    "nome_json": "Bom Dia Verônica. - T2E1 – Justiça - 🍿Clau",
-    "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp02ep01.html",
-    "capa": "https://image.tmdb.org/t/p/original/PLn7oAPyQa1zGlHhgU3ApUAyZj.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "filhos_da_anarquia_t04ep12.html",
-    "stem": "filhos_da_anarquia_t04ep12",
-    "nome_json": "Filhos da Anarquia - T4E12 – Queimado e Purificado - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/09/inix-filhos-da-anarquia-tp4e12.html",
-    "capa": "https://image.tmdb.org/t/p/original/7sPZMQNB2IwGGSSjHRO74v0JywA.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "filhos_da_anarquia_t04ep13.html",
-    "stem": "filhos_da_anarquia_t04ep13",
-    "nome_json": "Filhos da Anarquia - T4E13 – Ser, Parte 1 - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/09/inix-filhos-da-anarquia-tp4e13.html",
-    "capa": "https://image.tmdb.org/t/p/original/7sPZMQNB2IwGGSSjHRO74v0JywA.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "filhos_da_anarquia_t04ep14.html",
-    "stem": "filhos_da_anarquia_t04ep14",
-    "nome_json": "Filhos da Anarquia - T4E14 – Ser, Parte 2 - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/09/inix-filhos-da-anarquia-tp4e14.html",
-    "capa": "https://image.tmdb.org/t/p/original/7sPZMQNB2IwGGSSjHRO74v0JywA.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "filhos_da_anarquia_t05ep04.html",
-    "stem": "filhos_da_anarquia_t05ep04",
-    "nome_json": "Filhos da Anarquia - T5E4 – Bicicleta Roubada - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/09/inix-filhos-da-anarquia-tp5e05.html",
-    "capa": "https://image.tmdb.org/t/p/original/7sPZMQNB2IwGGSSjHRO74v0JywA.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "black_clover_t01ep12.html",
-    "stem": "black_clover_t01ep12",
-    "nome_json": "Black Clover - T1E12 – O Rei Mago Viu - 🍿Clau",
-    "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e12.html",
-    "capa": "https://image.tmdb.org/t/p/original/8lPKigAPp4wNp64ym8OdsbO604g.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "lendas_do_amanha_legends_of_tomorrow_t02ep04.html",
-    "stem": "lendas_do_amanha_legends_of_tomorrow_t02ep04",
-    "nome_json": "Lendas do Amanhã - (Legends of Tomorrow) - T2E4 – Abominações - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp2e04.html",
-    "capa": "https://image.tmdb.org/t/p/original/2fHuVBih1I0yNUeED6KCfARURWE.jpg",
-    "tentativas": 5
-  },
-  {
     "arquivo": "lendas_do_amanha_legends_of_tomorrow_t05ep04.html",
     "stem": "lendas_do_amanha_legends_of_tomorrow_t05ep04",
     "nome_json": "Lendas do Amanhã - (Legends of Tomorrow) - T5E4 – Mate Qualquer Coisa - 🍿Clau",
@@ -133,6 +69,38 @@
     "nome_json": "Big Bang: A Teoria - T5E1 – Análise do Reflexo do Skank - 🍿Clau",
     "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
     "capa": "https://image.tmdb.org/t/p/original/zx5DJbzqhQFATMnQP763LBhsL8H.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "armazem_13_t04ep20.html",
+    "stem": "armazem_13_t04ep20",
+    "nome_json": "Armazém 13 - T4E20 – Episódio 20 - 🍿Clau",
+    "url": "https://marcosx7.blogspot.com/2026/03/inix-armazem-13-tp4ep20.html",
+    "capa": "https://image.tmdb.org/t/p/original/veIu3hM6z5luuT87yu6h8pA9ppE.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "uma_familia_da_pesada_t02ep03.html",
+    "stem": "uma_familia_da_pesada_t02ep03",
+    "nome_json": "Uma Família da Pesada - T2E3 – Da Boom - 🍿Clau",
+    "url": "https://viniraveon.blogspot.com/2026/01/inix-uma-familia-da-pesada-tp2e03.html",
+    "capa": "https://image.tmdb.org/t/p/original/dzO0fsOsyKYxizjwHS7qlUZ1lhx.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "uma_familia_da_pesada_t02ep15.html",
+    "stem": "uma_familia_da_pesada_t02ep15",
+    "nome_json": "Uma Família da Pesada - T2E15 – Droga, Janet - 🍿Clau",
+    "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+    "capa": "https://image.tmdb.org/t/p/original/dzO0fsOsyKYxizjwHS7qlUZ1lhx.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "uma_familia_da_pesada_t02ep17.html",
+    "stem": "uma_familia_da_pesada_t02ep17",
+    "nome_json": "Uma Família da Pesada - T2E17 – Sexy Demais Para o Meu Corpo - 🍿Clau",
+    "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e17.html",
+    "capa": "https://image.tmdb.org/t/p/original/dzO0fsOsyKYxizjwHS7qlUZ1lhx.jpg",
     "tentativas": 1
   }
 ]
