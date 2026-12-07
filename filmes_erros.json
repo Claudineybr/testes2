@@ -104,12 +104,12 @@
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
       "robo": "filmes",
-      "quando": "2026-12-07T01:06:31+00:00",
-      "duracao_min": 9.1
+      "quando": "2026-12-07T01:16:23+00:00",
+      "duracao_min": 8.8
     },
     "acumulado": {
-      "requisicoes": 671,
-      "ok": 652,
+      "requisicoes": 703,
+      "ok": 684,
       "429": 10,
       "5xx": 0,
       "retries": 0,
@@ -119,7 +119,7 @@
       "conflitos": 0,
       "proxy_fallback": 10,
       "proxy_hit": 10,
-      "pausas_evitadas": 1872,
+      "pausas_evitadas": 1971,
       "http_realizados": 9,
       "playwright_skip": 42,
       "proxmint_listas": 10,
