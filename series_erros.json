@@ -2,391 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-06T22:27:32+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-filhos-da-anarquia-tp4e12.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-06T22:30:38+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp5e04.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-06T22:38:32+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp5e04.html",
-      "retentativa": true
-    },
-    {
-      "quando": "2026-12-06T22:51:15+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2026/01/inix-one-piece-serie-2023.html",
-      "slug": "one_piece_a_serie",
-      "problemas": [
-        "T1E1 aparece 2x com URLs diferentes",
-        "T2: faltam episódios [1]"
-      ],
-      "encontrado": {
-        "T1": 9,
-        "T2": 7
-      }
-    },
-    {
-      "quando": "2026-12-06T22:52:25+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2026/01/inix-dexter-2006.html",
-      "href": "https://viniraveon.blogspot.com/2026/03/inix-dexter-tp8e10_5.html",
-      "numero_href": 10,
-      "numero_texto": 11,
-      "texto": "Episódio 11 – Macaco na Caixa"
-    },
-    {
-      "quando": "2026-12-06T22:52:25+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2026/01/inix-dexter-2006.html",
-      "href": "https://viniraveon.blogspot.com/2026/03/inix-dexter-tp8e10_5.html",
-      "numero_href": 10,
-      "numero_texto": 11,
-      "texto": "Episódio 11 – Macaco na Caixa"
-    },
-    {
-      "quando": "2026-12-06T22:52:47+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2026/03/inix-estacao-19-2018.html",
-      "href": "https://viniseries3.blogspot.com/2026/03/inix-estacao-19-tp4e05_3.html",
-      "numero_href": 5,
-      "numero_texto": 6,
-      "texto": "E06 Treinar em Vão Episódio 6"
-    },
-    {
-      "quando": "2026-12-06T22:52:47+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2026/03/inix-estacao-19-2018.html",
-      "href": "https://viniseries3.blogspot.com/2026/03/inix-estacao-19-tp4e05_3.html",
-      "numero_href": 5,
-      "numero_texto": 6,
-      "texto": "E06 Treinar em Vão Episódio 6"
-    },
-    {
-      "quando": "2026-12-06T22:52:47+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "estacao_19_t01ep11.html",
-      "novo": "estacao_19_t02ep11.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/76773/2x11.mp4"
-    },
-    {
-      "quando": "2026-12-06T22:53:02+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "estacao_19_t01ep12.html",
-      "novo": "estacao_19_t02ep12.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/76773/2x12.mp4"
-    },
-    {
-      "quando": "2026-12-06T22:53:17+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "estacao_19_t01ep13.html",
-      "novo": "estacao_19_t02ep13.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/76773/2x13.mp4"
-    },
-    {
-      "quando": "2026-12-06T22:53:32+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "estacao_19_t01ep14.html",
-      "novo": "estacao_19_t02ep14.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/76773/2x14.mp4"
-    },
-    {
-      "quando": "2026-12-06T22:53:47+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "estacao_19_t01ep15.html",
-      "novo": "estacao_19_t02ep15.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/76773/2x15.mp4"
-    },
-    {
-      "quando": "2026-12-06T22:54:02+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "estacao_19_t01ep16.html",
-      "novo": "estacao_19_t02ep16.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/76773/2x16.mp4"
-    },
-    {
-      "quando": "2026-12-06T22:54:17+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "estacao_19_t01ep17.html",
-      "novo": "estacao_19_t02ep17.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/76773/2x17.mp4"
-    },
-    {
-      "quando": "2026-12-06T22:54:32+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "estacao_19_t01ep18.html",
-      "novo": "estacao_19_t05ep18.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/76773/5x18.mp4"
-    },
-    {
-      "quando": "2026-12-06T22:55:37+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2026/02/inix-todo-mundo-me-ama-2024.html",
-      "href": "https://vini7xgseries2.blogspot.com/2026/02/inix-todo-mundo-me-ama-tp1e19_26.html",
-      "numero_href": 19,
-      "numero_texto": 20,
-      "texto": "Episódio 20"
-    },
-    {
-      "quando": "2026-12-06T22:55:37+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2026/02/inix-todo-mundo-me-ama-2024.html",
-      "href": "https://vini7xgseries2.blogspot.com/2026/02/inix-todo-mundo-me-ama-tp1e19_26.html",
-      "numero_href": 19,
-      "numero_texto": 20,
-      "texto": "Episódio 20"
-    },
-    {
-      "quando": "2026-12-06T22:56:20+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2026/02/inix-os-simpsons-1989.html",
-      "href": "https://viniraveon.blogspot.com/2026/02/inix-os-simpsons-tp1e14.html",
-      "numero_href": 14,
-      "numero_texto": 1,
-      "texto": "Episódio 1 – A Prova Final"
-    },
-    {
-      "quando": "2026-12-06T22:56:20+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2026/02/inix-os-simpsons-1989.html",
-      "href": "https://viniraveon.blogspot.com/2026/02/inix-os-simpsons-tp3e04_19.html",
-      "numero_href": 4,
-      "numero_texto": 5,
-      "texto": "Episódio 5 – Definindo Homer"
-    },
-    {
-      "quando": "2026-12-06T22:56:20+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2026/02/inix-os-simpsons-1989.html",
-      "href": "https://viniraveon.blogspot.com/2026/02/inix-os-simpsons-tp1e14.html",
-      "numero_href": 14,
-      "numero_texto": 1,
-      "texto": "Episódio 1 – A Prova Final"
-    },
-    {
-      "quando": "2026-12-06T22:56:20+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2026/02/inix-os-simpsons-1989.html",
-      "href": "https://viniraveon.blogspot.com/2026/02/inix-os-simpsons-tp3e04_19.html",
-      "numero_href": 4,
-      "numero_texto": 5,
-      "texto": "Episódio 5 – Definindo Homer"
-    },
-    {
-      "quando": "2026-12-06T22:56:20+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2026/02/inix-os-simpsons-1989.html",
-      "slug": "os_simpsons",
-      "problemas": [
-        "T1E1 aparece 2x com URLs diferentes",
-        "T2: faltam episódios [1]"
-      ],
-      "encontrado": {
-        "T1": 14,
-        "T2": 21,
-        "T3": 24,
-        "T4": 22
-      }
-    },
-    {
-      "quando": "2026-12-06T22:57:02+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "avlu_prisao_de_mulheres_t01ep35.html",
-      "novo": "avlu_prisao_de_mulheres_t01ep34.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/78058/2x23.mp4"
-    },
-    {
-      "quando": "2026-12-06T22:57:26+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-futurama.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp2e13_78.html",
-      "numero_href": 13,
-      "numero_texto": 14,
-      "texto": "Episódio 14 – Como Hermes Requisitou Sua Frequência de Volta"
-    },
-    {
-      "quando": "2026-12-06T22:57:26+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-futurama.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp2e14_11.html",
-      "numero_href": 14,
-      "numero_texto": 15,
-      "texto": "Episódio 15 – Um Clone Meu"
-    },
-    {
-      "quando": "2026-12-06T22:57:26+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-futurama.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp2e13_78.html",
-      "numero_href": 13,
-      "numero_texto": 14,
-      "texto": "Episódio 14 – Como Hermes Requisitou Sua Frequência de Volta"
-    },
-    {
-      "quando": "2026-12-06T22:57:26+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-futurama.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp2e14_11.html",
-      "numero_href": 14,
-      "numero_texto": 15,
-      "texto": "Episódio 15 – Um Clone Meu"
-    },
-    {
-      "quando": "2026-12-06T22:57:27+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "futurama_t02ep03.html",
-      "novo": "futurama_t02ep02.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/615/2x2.mp4"
-    },
-    {
-      "quando": "2026-12-06T22:58:42+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2026/02/inix-this-is-us.html",
-      "slug": "this_is_us",
-      "problemas": [
-        "T3: faltam episódios [1, 2, 3, 4, 5, 6, 8, 9, 12]",
-        "T8: faltam episódios [7, 10, 11]"
-      ],
-      "encontrado": {
-        "T1": 18,
-        "T2": 18,
-        "T3": 9,
-        "T4": 18,
-        "T5": 16,
-        "T6": 18,
-        "T8": 9
-      }
-    },
-    {
-      "quando": "2026-12-06T23:03:48+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp5e04.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-06T23:11:42+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp5e04.html",
-      "retentativa": true
-    },
-    {
-      "quando": "2026-12-06T23:22:11+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2026/02/inix-o-cuco-de-cristal-2025.html",
-      "href": "https://viniraveon.blogspot.com/2026/02/inix-o-cuco-de-cristal-tp1e01_9.html",
-      "numero_href": 1,
-      "numero_texto": 2,
-      "texto": "Episódio 2 –"
-    },
-    {
-      "quando": "2026-12-06T23:22:11+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2026/02/inix-o-cuco-de-cristal-2025.html",
-      "href": "https://viniraveon.blogspot.com/2026/02/inix-o-cuco-de-cristal-tp1e01_9.html",
-      "numero_href": 1,
-      "numero_texto": 2,
-      "texto": "Episódio 2 –"
-    },
-    {
-      "quando": "2026-12-06T23:24:55+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/12/inix-percy-jackson-e-os-olimpianos_26.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-06T23:25:18+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "percy_jackson_e_os_olimpianos_t01ep04.html",
-      "novo": "percy_jackson_e_os_olimpianos_t02ep04.html",
-      "link": "https://cdn3.playmycnvs.com/Percy%20Jackson%20e%20os%20Olimpianos%20S01%20E04_103540.mp4"
-    },
-    {
-      "quando": "2026-12-06T23:26:03+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "doctor_who_t01ep01.html",
-      "ocupante": "doctor_who_t01ep01.html",
-      "nome_ocupante": "Doctor Who - T1E1 - 🍿Clau",
-      "nome_novo": "Doctor Who - T1E1 – Episódio 1 - 🍿Clau",
-      "link_ocupante": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E01_57243.mp4",
-      "link_novo": "https://cdn3.playmycnvs.com/Doctor%20Who%20S01%20E01_57243.mp4"
-    },
-    {
-      "quando": "2026-12-06T23:26:22+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "doctor_who_t01ep02.html",
-      "ocupante": "doctor_who_t01ep02.html",
-      "nome_ocupante": "Doctor Who - T1E2 - 🍿Clau",
-      "nome_novo": "Doctor Who - T1E2 – Episódio 2 - 🍿Clau",
-      "link_ocupante": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E02_57243.mp4",
-      "link_novo": "https://cdn3.playmycnvs.com/Doctor%20Who%20S01%20E02_57243.mp4"
-    },
-    {
-      "quando": "2026-12-06T23:26:39+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "doctor_who_t01ep03.html",
-      "ocupante": "doctor_who_t01ep03.html",
-      "nome_ocupante": "Doctor Who - T1E3 - 🍿Clau",
-      "nome_novo": "Doctor Who - T1E3 – Episódio 3 - 🍿Clau",
-      "link_ocupante": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E03_57243.mp4",
-      "link_novo": "https://cdn3.playmycnvs.com/Doctor%20Who%20S01%20E03_57243.mp4"
-    },
-    {
-      "quando": "2026-12-06T23:26:55+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2026/01/inix-doctor-who-tp01ep04.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-06T23:27:19+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "doctor_who_t01ep04.html",
-      "ocupante": "doctor_who_t01ep04.html",
-      "nome_ocupante": "Doctor Who - T1E4 - 🍿Clau",
-      "nome_novo": "Doctor Who - T1E4 – Episódio 4 - 🍿Clau",
-      "link_ocupante": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E04_57243.mp4",
-      "link_novo": "https://cdn3.playmycnvs.com/Doctor%20Who%20S01%20E04_57243.mp4"
-    },
-    {
-      "quando": "2026-12-06T23:27:43+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2026/01/inix-doctor-who-tp01ep05.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2026-12-06T23:28:13+00:00",
       "tipo": "slot_ocupado",
       "url": "",
@@ -4483,53 +4098,393 @@
       "tipo": "rate_limit",
       "url": "https://www.vini7xgrave.site/2025/08/inix-dead-like-me-2003.html",
       "seguidos": 5
+    },
+    {
+      "quando": "2026-12-07T12:58:42+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep05_2.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T13:06:41+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep05_2.html",
+      "serie": "https://www.vini7xgrave.site/2025/11/inix-mushuku-tensei-2021.html"
+    },
+    {
+      "quando": "2026-12-07T13:06:41+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/11/inix-mushuku-tensei-2021.html",
+      "seguidos": 1
+    },
+    {
+      "quando": "2026-12-07T13:08:11+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T13:18:12+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
+      "serie": "https://www.vini7xgrave.site/2025/09/inix-gatilho-2025.html"
+    },
+    {
+      "quando": "2026-12-07T13:18:12+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-gatilho-2025.html",
+      "seguidos": 2
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e13_13.html",
+      "numero_href": 13,
+      "numero_texto": 15,
+      "texto": "Episódio 15 - O Mago de Diamond"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20_13.html",
+      "numero_href": 20,
+      "numero_texto": 21,
+      "texto": "Episódio 21 - Motim na Capital"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e25_13.html",
+      "numero_href": 25,
+      "numero_texto": 26,
+      "texto": "Episódio 26 - Feras Feridas"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e26.html",
+      "numero_href": 26,
+      "numero_texto": 27,
+      "texto": "Episódio 27 - Luz"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e29_13.html",
+      "numero_href": 29,
+      "numero_texto": 30,
+      "texto": "Episódio 30 - O Mago Espelho"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e33.html",
+      "numero_href": 33,
+      "numero_texto": 31,
+      "texto": "Episódio 31 - Perseguição na Neve"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e32_13.html",
+      "numero_href": 32,
+      "numero_texto": 33,
+      "texto": "Episódio 33 - Para Ajudar Alguém um Dia"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e49.html",
+      "numero_href": 49,
+      "numero_texto": 48,
+      "texto": "Episódio 48 - Desespero vs. Esperança"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/09/inix-black-clover-tp2e07_13.html",
+      "numero_href": 7,
+      "numero_texto": 8,
+      "texto": "Episódio 8 - Chamas de Ódio"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e13_13.html",
+      "numero_href": 13,
+      "numero_texto": 15,
+      "texto": "Episódio 15 - O Mago de Diamond"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20_13.html",
+      "numero_href": 20,
+      "numero_texto": 21,
+      "texto": "Episódio 21 - Motim na Capital"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e25_13.html",
+      "numero_href": 25,
+      "numero_texto": 26,
+      "texto": "Episódio 26 - Feras Feridas"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e26.html",
+      "numero_href": 26,
+      "numero_texto": 27,
+      "texto": "Episódio 27 - Luz"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e29_13.html",
+      "numero_href": 29,
+      "numero_texto": 30,
+      "texto": "Episódio 30 - O Mago Espelho"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e33.html",
+      "numero_href": 33,
+      "numero_texto": 31,
+      "texto": "Episódio 31 - Perseguição na Neve"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e32_13.html",
+      "numero_href": 32,
+      "numero_texto": 33,
+      "texto": "Episódio 33 - Para Ajudar Alguém um Dia"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e49.html",
+      "numero_href": 49,
+      "numero_texto": 48,
+      "texto": "Episódio 48 - Desespero vs. Esperança"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/09/inix-black-clover-tp2e07_13.html",
+      "numero_href": 7,
+      "numero_texto": 8,
+      "texto": "Episódio 8 - Chamas de Ódio"
+    },
+    {
+      "quando": "2026-12-07T13:20:35+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e12.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T13:30:37+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e12.html",
+      "serie": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html"
+    },
+    {
+      "quando": "2026-12-07T13:30:37+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "seguidos": 3
+    },
+    {
+      "quando": "2026-12-07T13:34:00+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/lendas-do-amanha-legends-of-tomorrow.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp1e0.html",
+      "numero_href": 0,
+      "numero_texto": 1,
+      "texto": "Episódio 1 - Piloto: Parte Um"
+    },
+    {
+      "quando": "2026-12-07T13:34:00+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/lendas-do-amanha-legends-of-tomorrow.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp2e0.html",
+      "numero_href": 0,
+      "numero_texto": 1,
+      "texto": "Episódio 1 - Fora do Tempo"
+    },
+    {
+      "quando": "2026-12-07T13:34:00+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/lendas-do-amanha-legends-of-tomorrow.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp2e04_9.html",
+      "numero_href": 4,
+      "numero_texto": 5,
+      "texto": "Episódio 5 - Comprometido"
+    },
+    {
+      "quando": "2026-12-07T13:34:00+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/lendas-do-amanha-legends-of-tomorrow.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp1e0.html",
+      "numero_href": 0,
+      "numero_texto": 1,
+      "texto": "Episódio 1 - Piloto: Parte Um"
+    },
+    {
+      "quando": "2026-12-07T13:34:00+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/lendas-do-amanha-legends-of-tomorrow.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp2e0.html",
+      "numero_href": 0,
+      "numero_texto": 1,
+      "texto": "Episódio 1 - Fora do Tempo"
+    },
+    {
+      "quando": "2026-12-07T13:34:00+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/lendas-do-amanha-legends-of-tomorrow.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp2e04_9.html",
+      "numero_href": 4,
+      "numero_texto": 5,
+      "texto": "Episódio 5 - Comprometido"
+    },
+    {
+      "quando": "2026-12-07T13:34:01+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp2e04.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T13:35:30+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp5e04.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T13:46:00+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp5e04.html",
+      "serie": "https://www.vini7xgrave.site/2025/09/lendas-do-amanha-legends-of-tomorrow.html"
+    },
+    {
+      "quando": "2026-12-07T13:46:00+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/09/lendas-do-amanha-legends-of-tomorrow.html",
+      "seguidos": 4
+    },
+    {
+      "quando": "2026-12-07T13:50:35+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp1e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T13:51:35+00:00",
+      "tipo": "remapeamento_bloqueado",
+      "url": "",
+      "arquivo": "dead_like_me_t02ep01.html",
+      "novo": "dead_like_me_t01ep01.html",
+      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x1.mp4"
+    },
+    {
+      "quando": "2026-12-07T13:52:05+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp1e02.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T14:02:33+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp1e02.html",
+      "serie": "https://www.vini7xgrave.site/2025/08/inix-dead-like-me-2003.html"
+    },
+    {
+      "quando": "2026-12-07T14:02:33+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/08/inix-dead-like-me-2003.html",
+      "seguidos": 5
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 141,
-      "ok": 36,
-      "429": 5,
+      "requisicoes": 143,
+      "ok": 34,
+      "429": 7,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 5,
+      "falhas_definitivas": 7,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 1,
-      "proxy_fallback": 5,
-      "proxy_hit": 0,
-      "proxmint_listas": 5,
+      "proxy_fallback": 7,
+      "proxy_hit": 2,
+      "proxmint_listas": 7,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 110,
+      "skip_perfeito": 109,
       "feed_hit": 0,
-      "http_necessario": 9,
-      "playwright_skip": 3,
+      "http_necessario": 7,
+      "playwright_skip": 1,
       "episodios_tp_encontrados": 412,
       "robo": "series",
-      "quando": "2026-12-07T05:41:32+00:00",
-      "duracao_min": 71.0
+      "quando": "2026-12-07T14:02:33+00:00",
+      "duracao_min": 72.6
     },
     "acumulado": {
-      "requisicoes": 979,
-      "ok": 435,
-      "429": 50,
+      "requisicoes": 1122,
+      "ok": 469,
+      "429": 57,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 50,
+      "falhas_definitivas": 57,
       "html_invalido": 0,
       "serie_inconsistente": 19,
-      "conflitos": 51,
-      "proxy_fallback": 50,
-      "proxy_hit": 26,
-      "proxmint_listas": 50,
+      "conflitos": 52,
+      "proxy_fallback": 57,
+      "proxy_hit": 28,
+      "proxmint_listas": 57,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 3708,
+      "skip_perfeito": 3817,
       "feed_hit": 0,
-      "http_necessario": 155,
-      "playwright_skip": 80,
-      "episodios_tp_encontrados": 9122
+      "http_necessario": 162,
+      "playwright_skip": 81,
+      "episodios_tp_encontrados": 9534
     }
   }
 }
