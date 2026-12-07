@@ -168,11 +168,43 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T02:39:37+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-sequestro-1971-2024.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T02:41:09+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-o-protetor-2-2013.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T02:42:39+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-doente-de-amor-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T02:44:09+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/08/blog-post.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 49,
+      "requisicoes": 45,
       "ok": 37,
       "429": 4,
       "5xx": 0,
@@ -187,31 +219,31 @@
       "http_realizados": 0,
       "playwright_skip": 5,
       "proxmint_listas": 4,
-      "link_em_a_href": 2,
-      "link_convertido_w2embed": 1,
+      "link_em_a_href": 1,
+      "link_convertido_w2embed": 0,
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
       "robo": "filmes",
-      "quando": "2026-12-07T02:28:52+00:00",
-      "duracao_min": 16.8
+      "quando": "2026-12-07T02:45:09+00:00",
+      "duracao_min": 15.0
     },
     "acumulado": {
-      "requisicoes": 912,
-      "ok": 862,
-      "429": 21,
+      "requisicoes": 957,
+      "ok": 899,
+      "429": 25,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 21,
+      "falhas_definitivas": 25,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 21,
-      "proxy_hit": 21,
-      "pausas_evitadas": 2461,
+      "proxy_fallback": 25,
+      "proxy_hit": 25,
+      "pausas_evitadas": 2560,
       "http_realizados": 14,
-      "playwright_skip": 60,
-      "proxmint_listas": 21,
-      "link_em_a_href": 13,
+      "playwright_skip": 65,
+      "proxmint_listas": 25,
+      "link_em_a_href": 14,
       "link_convertido_w2embed": 1,
       "multifilme_paginas": 1,
       "multifilme_arquivos": 0
