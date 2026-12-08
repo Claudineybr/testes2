@@ -2,28 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-08T03:20:55+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep07.html",
-      "ocupante": "dead_like_me_t02ep07.html",
-      "nome_ocupante": "Dead Like Me - T2E7 – Reaper Madness (Loucura de ceifador) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E7 – Ritos de Passagem - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x7.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x7.mp4"
-    },
-    {
-      "quando": "2026-12-08T03:21:19+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep08.html",
-      "ocupante": "dead_like_me_t02ep08.html",
-      "nome_ocupante": "Dead Like Me - T2E8 – A Cook (Um cozinheiro) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E8 – O Artista da Fuga - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x8.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x8.mp4"
-    },
-    {
       "quando": "2026-12-08T03:21:41+00:00",
       "tipo": "http_esgotado",
       "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp2e9.html",
@@ -4848,22 +4826,36 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/08/inix-minha-vida-com-familia-walter-tp2e01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-08T08:49:38+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/08/inix-minha-vida-com-familia-walter-tp2e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-08T08:57:37+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/08/inix-minha-vida-com-familia-walter-tp2e01.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 57,
-      "ok": 35,
-      "429": 2,
+      "requisicoes": 53,
+      "ok": 32,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 2,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 2,
-      "proxy_hit": 1,
-      "proxmint_listas": 2,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 1,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
@@ -4872,27 +4864,27 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-08T08:39:17+00:00",
-      "duracao_min": 29.0
+      "quando": "2026-12-08T08:57:37+00:00",
+      "duracao_min": 17.1
     },
     "acumulado": {
-      "requisicoes": 1870,
-      "ok": 882,
-      "429": 129,
+      "requisicoes": 1923,
+      "ok": 914,
+      "429": 130,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 129,
+      "falhas_definitivas": 130,
       "html_invalido": 0,
       "serie_inconsistente": 84,
       "conflitos": 113,
-      "proxy_fallback": 129,
+      "proxy_fallback": 130,
       "proxy_hit": 90,
-      "proxmint_listas": 129,
+      "proxmint_listas": 130,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6788,
       "feed_hit": 0,
-      "http_necessario": 289,
+      "http_necessario": 290,
       "playwright_skip": 133,
       "episodios_tp_encontrados": 18920
     }
