@@ -2,47 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-08T03:23:38+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep11.html",
-      "ocupante": "dead_like_me_t02ep11.html",
-      "nome_ocupante": "Dead Like Me - T2E11 – The Bicycle Thief (Ladra de bicicleta) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E11 – Cinzas ao Vento - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x11.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x11.mp4"
-    },
-    {
-      "quando": "2026-12-08T03:24:02+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep13.html",
-      "ocupante": "dead_like_me_t02ep13.html",
-      "nome_ocupante": "Dead Like Me - T2E13 – Vacation (Férias) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E13 – Última Chamada - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x13.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x13.mp4"
-    },
-    {
-      "quando": "2026-12-08T03:24:25+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp2e14.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-08T03:25:25+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep14.html",
-      "ocupante": "dead_like_me_t02ep14.html",
-      "nome_ocupante": "Dead Like Me - T2E14 – Rest in Peace (Descanse em paz) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E14 – Sempre - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x14.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x14.mp4"
-    },
-    {
       "quando": "2026-12-08T03:26:14+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/06/inix-overlord-2017.html",
@@ -4832,18 +4791,54 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-09T00:38:42+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2026/12/inix-criatura-de-gyeongseong-2023.html",
+      "slug": "a_criatura_de_gyeongseong",
+      "problemas": [
+        "T1E3 aparece 2x com URLs diferentes",
+        "T2: faltam episódios [3]"
+      ],
+      "encontrado": {
+        "T1": 11,
+        "T2": 6
+      }
+    },
+    {
+      "quando": "2026-12-09T00:39:52+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp1e06_1.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-09T00:41:50+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e19.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-09T00:51:43+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e19.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 58,
-      "ok": 35,
+      "requisicoes": 60,
+      "ok": 37,
       "429": 2,
       "5xx": 0,
       "retries": 0,
       "falhas_definitivas": 2,
       "html_invalido": 0,
-      "serie_inconsistente": 0,
+      "serie_inconsistente": 1,
       "conflitos": 0,
       "proxy_fallback": 2,
       "proxy_hit": 1,
@@ -4852,33 +4847,33 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 4,
-      "playwright_skip": 3,
-      "episodios_tp_encontrados": 0,
+      "http_necessario": 6,
+      "playwright_skip": 5,
+      "episodios_tp_encontrados": 32,
       "robo": "series",
-      "quando": "2026-12-08T14:14:18+00:00",
-      "duracao_min": 21.6
+      "quando": "2026-12-09T00:51:43+00:00",
+      "duracao_min": 21.8
     },
     "acumulado": {
-      "requisicoes": 1981,
-      "ok": 949,
-      "429": 132,
+      "requisicoes": 2041,
+      "ok": 986,
+      "429": 134,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 132,
+      "falhas_definitivas": 134,
       "html_invalido": 0,
-      "serie_inconsistente": 84,
+      "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 132,
-      "proxy_hit": 91,
-      "proxmint_listas": 132,
+      "proxy_fallback": 134,
+      "proxy_hit": 92,
+      "proxmint_listas": 134,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6788,
       "feed_hit": 0,
-      "http_necessario": 294,
-      "playwright_skip": 136,
-      "episodios_tp_encontrados": 18920
+      "http_necessario": 300,
+      "playwright_skip": 141,
+      "episodios_tp_encontrados": 18952
     }
   }
 }
