@@ -2,89 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-08T03:26:46+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/06/inix-tp4e02_10.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-08T03:36:56+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2025/06/inix-tp4e02_10.html",
-      "serie": "https://www.vini7xgrave.site/2025/06/inix-overlord-2017.html"
-    },
-    {
-      "quando": "2026-12-08T03:36:56+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-overlord-2017.html",
-      "seguidos": 1
-    },
-    {
-      "quando": "2026-12-08T03:38:50+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-hells-paradise-2023.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp1e11_84.html",
-      "numero_href": 11,
-      "numero_texto": 12,
-      "texto": "Episódio 12 - Guarda-chuva e Tinta"
-    },
-    {
-      "quando": "2026-12-08T03:38:50+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-hells-paradise-2023.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp1e11_84.html",
-      "numero_href": 11,
-      "numero_texto": 12,
-      "texto": "Episódio 12 - Guarda-chuva e Tinta"
-    },
-    {
-      "quando": "2026-12-08T03:39:13+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-shangri-la-frontier-2023.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp2e01_8.html",
-      "numero_href": 1,
-      "numero_texto": 26,
-      "texto": "Episódio 26 - O seminu e seus alegres amigos em Golem Paradise"
-    },
-    {
-      "quando": "2026-12-08T03:39:13+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-shangri-la-frontier-2023.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp2e03_8.html",
-      "numero_href": 3,
-      "numero_texto": 27,
-      "texto": "Episódio 27 - O Porteiro inflexível"
-    },
-    {
-      "quando": "2026-12-08T03:39:13+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-shangri-la-frontier-2023.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp2e03_70.html",
-      "numero_href": 3,
-      "numero_texto": 28,
-      "texto": "Episódio 28 - Reuniões aceleradas, desejos crescentes e várias pontas soltas"
-    },
-    {
-      "quando": "2026-12-08T03:39:13+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-shangri-la-frontier-2023.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp2e04_8.html",
-      "numero_href": 4,
-      "numero_texto": 29,
-      "texto": "Episódio 29 - Quando a humanidade sonha com o impossível e caminha pelos céus"
-    },
-    {
-      "quando": "2026-12-08T03:39:13+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-shangri-la-frontier-2023.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp2e05_8.html",
-      "numero_href": 5,
-      "numero_texto": 30,
-      "texto": "Episódio 30 - O impulso é a fome; a persistência, a sede"
-    },
-    {
       "quando": "2026-12-08T03:39:13+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/06/inix-shangri-la-frontier-2023.html",
@@ -4823,52 +4740,132 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-10T02:26:50+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e10.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-10T02:32:18+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-filhos-da-anarquia-tp4e14.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-10T02:37:55+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/05/inix-tp1e04_7.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-10T02:38:42+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/05/inix-tp1e05_7.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-10T02:41:54+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/05/inix-tp2e04_7.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-10T02:43:21+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/05/inix-tp2e06_7.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-10T02:45:12+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp5e01_28.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-10T02:46:40+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp5e03_28.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-10T02:47:39+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp5e04_28.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-10T02:50:43+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp5e10_28.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 53,
-      "ok": 32,
-      "429": 1,
+      "requisicoes": 119,
+      "ok": 107,
+      "429": 10,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 10,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
-      "proxy_hit": 0,
-      "proxmint_listas": 1,
+      "proxy_fallback": 10,
+      "proxy_hit": 10,
+      "proxmint_listas": 10,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 1,
-      "playwright_skip": 0,
+      "http_necessario": 75,
+      "playwright_skip": 75,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-09T12:10:50+00:00",
-      "duracao_min": 17.0
+      "quando": "2026-12-10T02:54:20+00:00",
+      "duracao_min": 44.2
     },
     "acumulado": {
-      "requisicoes": 2094,
-      "ok": 1018,
-      "429": 135,
+      "requisicoes": 2213,
+      "ok": 1125,
+      "429": 145,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 135,
+      "falhas_definitivas": 145,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 135,
-      "proxy_hit": 92,
-      "proxmint_listas": 135,
+      "proxy_fallback": 145,
+      "proxy_hit": 102,
+      "proxmint_listas": 145,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6788,
       "feed_hit": 0,
-      "http_necessario": 301,
-      "playwright_skip": 141,
+      "http_necessario": 376,
+      "playwright_skip": 216,
       "episodios_tp_encontrados": 18952
     }
   }
