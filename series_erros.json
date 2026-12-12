@@ -5,24 +5,6 @@
       "quando": "2026-12-08T03:39:13+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/06/inix-shangri-la-frontier-2023.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp2e12_8.html",
-      "numero_href": 12,
-      "numero_texto": 37,
-      "texto": "Episódio 37 - Abrace a Luz da Ambição, Parte 2"
-    },
-    {
-      "quando": "2026-12-08T03:39:13+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-shangri-la-frontier-2023.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp2e13_8.html",
-      "numero_href": 13,
-      "numero_texto": 38,
-      "texto": "Episódio 38 - Abrace a Luz da Ambição, Parte 3"
-    },
-    {
-      "quando": "2026-12-08T03:39:13+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-shangri-la-frontier-2023.html",
       "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp2e14_8.html",
       "numero_href": 14,
       "numero_texto": 39,
@@ -4812,12 +4794,26 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/01/inix-uma-familia-da-pesada-tp2e03.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-12T02:26:39+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-12T02:35:30+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 55,
-      "ok": 34,
+      "requisicoes": 86,
+      "ok": 65,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -4832,32 +4828,32 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 3,
-      "playwright_skip": 2,
+      "http_necessario": 34,
+      "playwright_skip": 33,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-11T08:56:32+00:00",
-      "duracao_min": 18.6
+      "quando": "2026-12-12T02:35:30+00:00",
+      "duracao_min": 30.5
     },
     "acumulado": {
-      "requisicoes": 2399,
-      "ok": 1264,
-      "429": 150,
+      "requisicoes": 2485,
+      "ok": 1329,
+      "429": 151,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 150,
+      "falhas_definitivas": 151,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 150,
+      "proxy_fallback": 151,
       "proxy_hit": 106,
-      "proxmint_listas": 150,
+      "proxmint_listas": 151,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6788,
       "feed_hit": 0,
-      "http_necessario": 452,
-      "playwright_skip": 291,
+      "http_necessario": 486,
+      "playwright_skip": 324,
       "episodios_tp_encontrados": 18952
     }
   }
