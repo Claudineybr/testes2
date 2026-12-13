@@ -1,0 +1,119 @@
+{
+  "contagem": {},
+  "eventos": [
+    {
+      "quando": "2026-12-13T22:51:08+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2026/12/inix-criatura-de-gyeongseong-2023.html",
+      "slug": "a_criatura_de_gyeongseong",
+      "problemas": [
+        "T1E3 aparece 2x com URLs diferentes",
+        "T2: faltam episódios [3]"
+      ],
+      "encontrado": {
+        "T1": 11,
+        "T2": 6
+      }
+    },
+    {
+      "quando": "2026-12-13T22:53:36+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "href": "https://viniraveon.blogspot.com/2026/10/inix-into-badlands-2015-tp3e03.html",
+      "numero_href": 3,
+      "numero_texto": 2,
+      "texto": "Episódio 2 – Chapter XVIII: Moon Rises, Raven Seeks (A Lua Sobe, o Corvo Procura"
+    },
+    {
+      "quando": "2026-12-13T22:53:36+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "href": "https://viniraveon.blogspot.com/2026/10/inix-into-badlands-2015-tp3e03.html",
+      "numero_href": 3,
+      "numero_texto": 2,
+      "texto": "Episódio 2 – Chapter XVIII: Moon Rises, Raven Seeks (A Lua Sobe, o Corvo Procura"
+    },
+    {
+      "quando": "2026-12-13T22:53:36+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "slug": "into_the_badlands",
+      "problemas": [
+        "T1E1 aparece 2x com URLs diferentes",
+        "T1E2 aparece 2x com URLs diferentes",
+        "T1E3 aparece 2x com URLs diferentes",
+        "T1E4 aparece 2x com URLs diferentes",
+        "T1E5 aparece 2x com URLs diferentes",
+        "T1E6 aparece 2x com URLs diferentes",
+        "T1: esperado 6 eps, encontrado 10",
+        "T2: esperado 10 eps, encontrado 0",
+        "temporadas [2] existem em disco mas não foram achadas na página"
+      ],
+      "encontrado": {
+        "T1": 16,
+        "T3": 16
+      }
+    },
+    {
+      "quando": "2026-12-13T23:00:41+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-13T23:09:25+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
+      "retentativa": true
+    }
+  ],
+  "metricas": {
+    "ultima_run": {
+      "requisicoes": 61,
+      "ok": 40,
+      "429": 1,
+      "5xx": 0,
+      "retries": 0,
+      "falhas_definitivas": 1,
+      "html_invalido": 0,
+      "serie_inconsistente": 2,
+      "conflitos": 0,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 1,
+      "link_em_a_href": 0,
+      "link_convertido_w2embed": 0,
+      "skip_perfeito": 184,
+      "feed_hit": 0,
+      "http_necessario": 2,
+      "playwright_skip": 1,
+      "episodios_tp_encontrados": 456,
+      "robo": "series",
+      "quando": "2026-12-13T23:09:25+00:00",
+      "duracao_min": 27.0
+    },
+    "acumulado": {
+      "requisicoes": 61,
+      "ok": 40,
+      "429": 1,
+      "5xx": 0,
+      "retries": 0,
+      "falhas_definitivas": 1,
+      "html_invalido": 0,
+      "serie_inconsistente": 2,
+      "conflitos": 0,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 1,
+      "link_em_a_href": 0,
+      "link_convertido_w2embed": 0,
+      "skip_perfeito": 184,
+      "feed_hit": 0,
+      "http_necessario": 2,
+      "playwright_skip": 1,
+      "episodios_tp_encontrados": 456
+    }
+  }
+}
