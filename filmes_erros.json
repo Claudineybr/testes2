@@ -12,8 +12,8 @@
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 37,
-      "ok": 37,
+      "requisicoes": 38,
+      "ok": 38,
       "429": 0,
       "5xx": 0,
       "retries": 0,
@@ -23,21 +23,21 @@
       "conflitos": 0,
       "proxy_fallback": 0,
       "proxy_hit": 0,
-      "pausas_evitadas": 99,
-      "http_realizados": 0,
+      "pausas_evitadas": 98,
+      "http_realizados": 1,
       "playwright_skip": 5,
       "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "multifilme_paginas": 0,
+      "multifilme_paginas": 1,
       "multifilme_arquivos": 0,
       "robo": "filmes",
-      "quando": "2026-12-14T01:06:08+00:00",
-      "duracao_min": 10.7
+      "quando": "2026-12-14T01:19:00+00:00",
+      "duracao_min": 11.1
     },
     "acumulado": {
-      "requisicoes": 373,
-      "ok": 372,
+      "requisicoes": 411,
+      "ok": 410,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -47,13 +47,13 @@
       "conflitos": 0,
       "proxy_fallback": 1,
       "proxy_hit": 1,
-      "pausas_evitadas": 1082,
-      "http_realizados": 7,
-      "playwright_skip": 19,
+      "pausas_evitadas": 1180,
+      "http_realizados": 8,
+      "playwright_skip": 24,
       "proxmint_listas": 1,
       "link_em_a_href": 3,
       "link_convertido_w2embed": 0,
-      "multifilme_paginas": 0,
+      "multifilme_paginas": 1,
       "multifilme_arquivos": 0
     }
   }
