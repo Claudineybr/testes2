@@ -2,234 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-14T03:04:29+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "href": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp4e14.html",
-      "numero_href": 14,
-      "numero_texto": 13,
-      "texto": "Episódio 13 - Pecados do Pai"
-    },
-    {
-      "quando": "2026-12-14T03:04:29+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "href": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp4e15.html",
-      "numero_href": 15,
-      "numero_texto": 14,
-      "texto": "Episódio 14 - Código de Silêncio"
-    },
-    {
-      "quando": "2026-12-14T03:04:29+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "href": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp4e16.html",
-      "numero_href": 16,
-      "numero_texto": 15,
-      "texto": "Episódio 15 - Levado"
-    },
-    {
-      "quando": "2026-12-14T03:04:29+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "href": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp4e17.html",
-      "numero_href": 17,
-      "numero_texto": 16,
-      "texto": "Episódio 16 - Corações Partidos"
-    },
-    {
-      "quando": "2026-12-14T03:04:29+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "href": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp4e18.html",
-      "numero_href": 18,
-      "numero_texto": 17,
-      "texto": "Episódio 17 - Farol de Esperança"
-    },
-    {
-      "quando": "2026-12-14T03:04:29+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "href": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp4e19.html",
-      "numero_href": 19,
-      "numero_texto": 18,
-      "texto": "Episódio 18 - Onze e Cinquenta e Nove"
-    },
-    {
-      "quando": "2026-12-14T03:04:29+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "href": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp4e20.html",
-      "numero_href": 20,
-      "numero_texto": 19,
-      "texto": "Episódio 19 - O Grito da Canário"
-    },
-    {
-      "quando": "2026-12-14T03:04:29+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "href": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp4e21.html",
-      "numero_href": 21,
-      "numero_texto": 20,
-      "texto": "Episódio 20 - Gênesis"
-    },
-    {
-      "quando": "2026-12-14T03:04:29+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "href": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp4e22.html",
-      "numero_href": 22,
-      "numero_texto": 21,
-      "texto": "Episódio 21 - Ponto Monumental"
-    },
-    {
-      "quando": "2026-12-14T03:04:29+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "href": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp4e23.html",
-      "numero_href": 23,
-      "numero_texto": 22,
-      "texto": "Episódio 22 - Perdido no Dilúvio"
-    },
-    {
-      "quando": "2026-12-14T03:04:30+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp4e23.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-14T03:04:54+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "arqueiro_verde_arrow_t04ep23.html",
-      "novo": "arqueiro_verde_arrow_t04ep22.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/1412/4x23.mp4"
-    },
-    {
-      "quando": "2026-12-14T03:05:14+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-flash-2014.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/09/inix-flash-tp1e22_7.html",
-      "numero_href": 22,
-      "numero_texto": 23,
-      "texto": "Episódio 23 - Rápido o Bastante"
-    },
-    {
-      "quando": "2026-12-14T03:05:14+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-flash-2014.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/09/inix-flash-tp1e22_7.html",
-      "numero_href": 22,
-      "numero_texto": 23,
-      "texto": "Episódio 23 - Rápido o Bastante"
-    },
-    {
-      "quando": "2026-12-14T03:05:17+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://vini7xgseries2.blogspot.com/2025/09/inix-flash-tp1e02.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-14T03:05:47+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "flash_t02ep02.html",
-      "novo": "flash_t01ep02.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/60735/1x2.mp4"
-    },
-    {
-      "quando": "2026-12-14T03:06:17+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "flash_t02ep03.html",
-      "novo": "flash_t01ep03.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/60735/1x3.mp4"
-    },
-    {
-      "quando": "2026-12-14T03:06:44+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "flash_t02ep10.html",
-      "novo": "flash_t01ep10.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/60735/1x10.mp4"
-    },
-    {
-      "quando": "2026-12-14T03:07:08+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "flash_t02ep14.html",
-      "novo": "flash_t01ep14.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/60735/1x14.mp4"
-    },
-    {
-      "quando": "2026-12-14T03:07:30+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "flash_t02ep15.html",
-      "novo": "flash_t01ep15.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/60735/1x15.mp4"
-    },
-    {
-      "quando": "2026-12-14T03:07:49+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "flash_t02ep16.html",
-      "novo": "flash_t01ep16.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/60735/1x16.mp4"
-    },
-    {
-      "quando": "2026-12-14T03:08:07+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "flash_t02ep17.html",
-      "novo": "flash_t01ep17.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/60735/1x17.mp4"
-    },
-    {
-      "quando": "2026-12-14T03:08:23+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "flash_t02ep18.html",
-      "novo": "flash_t01ep18.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/60735/1x18.mp4"
-    },
-    {
-      "quando": "2026-12-14T03:08:38+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "flash_t02ep19.html",
-      "novo": "flash_t01ep19.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/60735/1x19.mp4"
-    },
-    {
-      "quando": "2026-12-14T03:08:53+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "flash_t02ep20.html",
-      "novo": "flash_t01ep20.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/60735/1x20.mp4"
-    },
-    {
-      "quando": "2026-12-14T03:09:08+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "flash_t02ep21.html",
-      "novo": "flash_t01ep21.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/60735/1x21.mp4"
-    },
-    {
-      "quando": "2026-12-14T03:09:23+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "flash_t02ep22.html",
-      "novo": "flash_t01ep22.html",
-      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/60735/1x22.mp4"
-    },
-    {
       "quando": "2026-12-14T03:09:38+00:00",
       "tipo": "remapeamento_bloqueado",
       "url": "",
@@ -4765,53 +4537,329 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/01/inix-uma-familia-da-pesada-tp2e03.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-14T07:31:10+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-tp1e10.html",
+      "slug": "tp1_e10",
+      "problemas": [
+        "T1E10 aparece 8x com URLs diferentes",
+        "T1: faltam episódios [2, 3, 4, 5, 6, 7, 8, 9]"
+      ],
+      "encontrado": {
+        "T1": 9
+      }
+    },
+    {
+      "quando": "2026-12-14T07:31:34+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-tp2e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-14T07:38:19+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-tp2e01.html",
+      "slug": "tp2_e01",
+      "problemas": [
+        "T2E1 aparece 8x com URLs diferentes"
+      ],
+      "encontrado": {
+        "T1": 1,
+        "T2": 8
+      }
+    },
+    {
+      "quando": "2026-12-14T07:39:03+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-last-of-us.html",
+      "href": "https://viniraveon.blogspot.com/2025/08/inix-last-of-us-tp2e0.html",
+      "numero_href": 0,
+      "numero_texto": 3,
+      "texto": "Episódio 3: Caminhos Cruzados"
+    },
+    {
+      "quando": "2026-12-14T07:39:03+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-last-of-us.html",
+      "href": "https://viniraveon.blogspot.com/2025/08/inix-last-of-us-tp2e0.html",
+      "numero_href": 0,
+      "numero_texto": 3,
+      "texto": "Episódio 3: Caminhos Cruzados"
+    },
+    {
+      "quando": "2026-12-14T07:39:48+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-nascer-da-lua.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e01_12.html",
+      "numero_href": 1,
+      "numero_texto": 2,
+      "texto": "Episódio 2"
+    },
+    {
+      "quando": "2026-12-14T07:39:48+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-nascer-da-lua.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e01_12.html",
+      "numero_href": 1,
+      "numero_texto": 2,
+      "texto": "Episódio 2"
+    },
+    {
+      "quando": "2026-12-14T07:39:48+00:00",
+      "tipo": "remapeamento_bloqueado",
+      "url": "",
+      "arquivo": "nascer_da_lua_t01ep07.html",
+      "novo": "nascer_da_lua_t01ep05.html",
+      "link": "https://sinalprivado.info/cache/fa79f448-0086-4347-b0d5-d64ec38b1038/playlist.m3u8"
+    },
+    {
+      "quando": "2026-12-14T07:40:56+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-uma-mente-excecional.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/04/inix-uma-mente-excecional-tp1e06.html",
+      "numero_href": 6,
+      "numero_texto": 5,
+      "texto": "Episódio 05"
+    },
+    {
+      "quando": "2026-12-14T07:40:56+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-uma-mente-excecional.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/04/inix-uma-mente-excecional-tp1e06.html",
+      "numero_href": 6,
+      "numero_texto": 5,
+      "texto": "Episódio 05"
+    },
+    {
+      "quando": "2026-12-14T07:41:39+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-apenas-um-show.html",
+      "slug": "apenas_um_show",
+      "problemas": [
+        "T1E10 aparece 2x com URLs diferentes",
+        "T1E11 aparece 2x com URLs diferentes",
+        "T2: faltam episódios [10, 11]"
+      ],
+      "encontrado": {
+        "T1": 14,
+        "T2": 20
+      }
+    },
+    {
+      "quando": "2026-12-14T07:41:59+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-os-originais-originals.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e10_91.html",
+      "numero_href": 10,
+      "numero_texto": 9,
+      "texto": "Episódio 9: Reigning Pain in New Orleans"
+    },
+    {
+      "quando": "2026-12-14T07:41:59+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-os-originais-originals.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp2e02_7.html",
+      "numero_href": 2,
+      "numero_texto": 3,
+      "texto": "Episódio 3: O Filho de Toda Mãe"
+    },
+    {
+      "quando": "2026-12-14T07:41:59+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-os-originais-originals.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e10_91.html",
+      "numero_href": 10,
+      "numero_texto": 9,
+      "texto": "Episódio 9: Reigning Pain in New Orleans"
+    },
+    {
+      "quando": "2026-12-14T07:41:59+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-os-originais-originals.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp2e02_7.html",
+      "numero_href": 2,
+      "numero_texto": 3,
+      "texto": "Episódio 3: O Filho de Toda Mãe"
+    },
+    {
+      "quando": "2026-12-14T07:41:59+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-os-originais-originals.html",
+      "slug": "os_originais_the_originals",
+      "problemas": [
+        "T1E2 aparece 2x com URLs diferentes",
+        "T1E6 aparece 2x com URLs diferentes",
+        "T1E16 aparece 2x com URLs diferentes",
+        "T1E18 aparece 2x com URLs diferentes",
+        "T1E19 aparece 2x com URLs diferentes",
+        "T1E21 aparece 2x com URLs diferentes",
+        "T2: faltam episódios [2, 6, 16, 18, 19, 21]"
+      ],
+      "encontrado": {
+        "T1": 28,
+        "T2": 16,
+        "T3": 22,
+        "T4": 13,
+        "T5": 13
+      }
+    },
+    {
+      "quando": "2026-12-14T07:43:03+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-ponto-cego.html",
+      "slug": "ponto_cego",
+      "problemas": [
+        "T1E13 aparece 2x com URLs diferentes",
+        "T1: faltam episódios [12]",
+        "T2: faltam episódios [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 17]"
+      ],
+      "encontrado": {
+        "T1": 23,
+        "T2": 9
+      }
+    },
+    {
+      "quando": "2026-12-14T07:43:49+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/blog-post_6.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e02_24.html",
+      "numero_href": 2,
+      "numero_texto": 3,
+      "texto": "Episódio 3"
+    },
+    {
+      "quando": "2026-12-14T07:43:49+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/blog-post_6.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e06_58.html",
+      "numero_href": 6,
+      "numero_texto": 5,
+      "texto": "Episódio 5"
+    },
+    {
+      "quando": "2026-12-14T07:43:49+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/blog-post_6.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e02_24.html",
+      "numero_href": 2,
+      "numero_texto": 3,
+      "texto": "Episódio 3"
+    },
+    {
+      "quando": "2026-12-14T07:43:49+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/blog-post_6.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e06_58.html",
+      "numero_href": 6,
+      "numero_texto": 5,
+      "texto": "Episódio 5"
+    },
+    {
+      "quando": "2026-12-14T07:45:16+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-phineas-e-ferb.html",
+      "slug": "phineas_e_ferb",
+      "problemas": [
+        "T1E18 aparece 2x com URLs diferentes",
+        "T1: faltam episódios [1, 19]"
+      ],
+      "encontrado": {
+        "T1": 25
+      }
+    },
+    {
+      "quando": "2026-12-14T07:45:38+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
+      "slug": "que_legal_scooby_doo",
+      "problemas": [
+        "T1E19 aparece 2x com URLs diferentes",
+        "T1: faltam episódios [20]"
+      ],
+      "encontrado": {
+        "T1": 26
+      }
+    },
+    {
+      "quando": "2026-12-14T07:50:35+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e05.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-14T07:56:42+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e08_37.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-14T08:01:42+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-14T08:12:06+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 93,
-      "ok": 52,
-      "429": 6,
+      "requisicoes": 115,
+      "ok": 66,
+      "429": 4,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 6,
+      "falhas_definitivas": 4,
       "html_invalido": 0,
-      "serie_inconsistente": 19,
+      "serie_inconsistente": 7,
       "conflitos": 1,
-      "proxy_fallback": 6,
-      "proxy_hit": 5,
-      "proxmint_listas": 6,
+      "proxy_fallback": 4,
+      "proxy_hit": 3,
+      "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 273,
+      "skip_perfeito": 209,
       "feed_hit": 0,
-      "http_necessario": 5,
-      "playwright_skip": 2,
-      "episodios_tp_encontrados": 1174,
+      "http_necessario": 32,
+      "playwright_skip": 27,
+      "episodios_tp_encontrados": 838,
       "robo": "series",
-      "quando": "2026-12-14T07:20:13+00:00",
-      "duracao_min": 39.8
+      "quando": "2026-12-14T08:12:06+00:00",
+      "duracao_min": 50.1
     },
     "acumulado": {
-      "requisicoes": 1183,
-      "ok": 803,
-      "429": 50,
+      "requisicoes": 1298,
+      "ok": 869,
+      "429": 54,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 50,
+      "falhas_definitivas": 54,
       "html_invalido": 0,
-      "serie_inconsistente": 60,
-      "conflitos": 99,
-      "proxy_fallback": 50,
-      "proxy_hit": 37,
-      "proxmint_listas": 50,
+      "serie_inconsistente": 67,
+      "conflitos": 100,
+      "proxy_fallback": 54,
+      "proxy_hit": 40,
+      "proxmint_listas": 54,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 5965,
+      "skip_perfeito": 6174,
       "feed_hit": 0,
-      "http_necessario": 385,
-      "playwright_skip": 272,
-      "episodios_tp_encontrados": 14596
+      "http_necessario": 417,
+      "playwright_skip": 299,
+      "episodios_tp_encontrados": 15434
     }
   }
 }
