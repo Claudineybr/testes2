@@ -5,51 +5,6 @@
       "quando": "2026-12-14T03:36:23+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/06/inix-haikyu-2014.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp3e01_12.html",
-      "numero_href": 1,
-      "numero_texto": 51,
-      "texto": "Episódio 51 - Saudações"
-    },
-    {
-      "quando": "2026-12-14T03:36:23+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-haikyu-2014.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp3e02_12.html",
-      "numero_href": 2,
-      "numero_texto": 52,
-      "texto": "Episódio 52 - A ameaça canhota"
-    },
-    {
-      "quando": "2026-12-14T03:36:23+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-haikyu-2014.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp3e03_12.html",
-      "numero_href": 3,
-      "numero_texto": 53,
-      "texto": "Episódio 53 - GUESS MONSTER"
-    },
-    {
-      "quando": "2026-12-14T03:36:23+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-haikyu-2014.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp3e04_12.html",
-      "numero_href": 4,
-      "numero_texto": 54,
-      "texto": "Episódio 54 - O halo da Lua"
-    },
-    {
-      "quando": "2026-12-14T03:36:23+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-haikyu-2014.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp3e05_12.html",
-      "numero_href": 5,
-      "numero_texto": 55,
-      "texto": "Episódio 55 - Indivíduos vs. números"
-    },
-    {
-      "quando": "2026-12-14T03:36:23+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-haikyu-2014.html",
       "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp3e06_12.html",
       "numero_href": 6,
       "numero_texto": 56,
@@ -4845,52 +4800,90 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-16T22:38:04+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-filhos-da-anarquia-tp4e12.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-16T22:38:51+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-filhos-da-anarquia-tp4e13.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-16T22:39:51+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-filhos-da-anarquia-tp4e14.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-16T22:45:48+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e13.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-16T22:56:13+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e13.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 53,
-      "ok": 32,
-      "429": 1,
+      "requisicoes": 70,
+      "ok": 37,
+      "429": 4,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 4,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
-      "proxy_hit": 0,
-      "proxmint_listas": 1,
+      "proxy_fallback": 4,
+      "proxy_hit": 3,
+      "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 1,
-      "playwright_skip": 0,
+      "http_necessario": 6,
+      "playwright_skip": 5,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-16T15:00:39+00:00",
-      "duracao_min": 18.0
+      "quando": "2026-12-16T22:56:13+00:00",
+      "duracao_min": 27.7
     },
     "acumulado": {
-      "requisicoes": 1801,
-      "ok": 1184,
-      "429": 71,
+      "requisicoes": 1871,
+      "ok": 1221,
+      "429": 75,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 71,
+      "falhas_definitivas": 75,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 110,
-      "proxy_fallback": 71,
-      "proxy_hit": 50,
-      "proxmint_listas": 71,
+      "proxy_fallback": 75,
+      "proxy_hit": 53,
+      "proxmint_listas": 75,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6410,
       "feed_hit": 0,
-      "http_necessario": 509,
-      "playwright_skip": 374,
+      "http_necessario": 515,
+      "playwright_skip": 379,
       "episodios_tp_encontrados": 17584
     }
   }
