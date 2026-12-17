@@ -5,24 +5,6 @@
       "quando": "2026-12-14T03:36:23+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/06/inix-haikyu-2014.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp3e08_12.html",
-      "numero_href": 8,
-      "numero_texto": 58,
-      "texto": "Episódio 58 - Um homem desagradável"
-    },
-    {
-      "quando": "2026-12-14T03:36:23+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-haikyu-2014.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp3e09_12.html",
-      "numero_href": 9,
-      "numero_texto": 59,
-      "texto": "Episódio 59 - Os idiotas do vôlei"
-    },
-    {
-      "quando": "2026-12-14T03:36:23+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-haikyu-2014.html",
       "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp3e10_12.html",
       "numero_href": 10,
       "numero_texto": 60,
@@ -4834,12 +4816,26 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp5e04.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-17T09:18:18+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-17T09:27:09+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 61,
-      "ok": 40,
+      "requisicoes": 53,
+      "ok": 32,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -4854,31 +4850,31 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 9,
-      "playwright_skip": 8,
+      "http_necessario": 1,
+      "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-17T03:02:11+00:00",
-      "duracao_min": 20.6
+      "quando": "2026-12-17T09:27:09+00:00",
+      "duracao_min": 18.0
     },
     "acumulado": {
-      "requisicoes": 1932,
-      "ok": 1261,
-      "429": 76,
+      "requisicoes": 1985,
+      "ok": 1293,
+      "429": 77,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 76,
+      "falhas_definitivas": 77,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 110,
-      "proxy_fallback": 76,
+      "proxy_fallback": 77,
       "proxy_hit": 53,
-      "proxmint_listas": 76,
+      "proxmint_listas": 77,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6410,
       "feed_hit": 0,
-      "http_necessario": 524,
+      "http_necessario": 525,
       "playwright_skip": 387,
       "episodios_tp_encontrados": 17584
     }
