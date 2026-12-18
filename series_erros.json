@@ -5,24 +5,6 @@
       "quando": "2026-12-14T03:36:23+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/06/inix-haikyu-2014.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e05_12.html",
-      "numero_href": 5,
-      "numero_texto": 65,
-      "texto": "Episódio 65 - Fome"
-    },
-    {
-      "quando": "2026-12-14T03:36:23+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-haikyu-2014.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e06_12.html",
-      "numero_href": 6,
-      "numero_texto": 66,
-      "texto": "Episódio 66 - Melhorias"
-    },
-    {
-      "quando": "2026-12-14T03:36:23+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-haikyu-2014.html",
       "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e07_12.html",
       "numero_href": 7,
       "numero_texto": 67,
@@ -4821,15 +4803,29 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e13.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-18T03:49:28+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e19.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-18T03:58:17+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e19.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 53,
-      "ok": 32,
-      "429": 1,
+      "requisicoes": 55,
+      "ok": 33,
+      "429": 2,
       "5xx": 0,
-      "retries": 0,
+      "retries": 1,
       "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
@@ -4841,32 +4837,32 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 1,
-      "playwright_skip": 0,
+      "http_necessario": 2,
+      "playwright_skip": 1,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-18T00:03:01+00:00",
-      "duracao_min": 17.9
+      "quando": "2026-12-18T03:58:17+00:00",
+      "duracao_min": 19.7
     },
     "acumulado": {
-      "requisicoes": 2157,
-      "ok": 1422,
-      "429": 80,
+      "requisicoes": 2212,
+      "ok": 1455,
+      "429": 82,
       "5xx": 0,
-      "retries": 0,
-      "falhas_definitivas": 80,
+      "retries": 1,
+      "falhas_definitivas": 81,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 110,
-      "proxy_fallback": 80,
+      "proxy_fallback": 81,
       "proxy_hit": 54,
-      "proxmint_listas": 80,
+      "proxmint_listas": 81,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6410,
       "feed_hit": 0,
-      "http_necessario": 560,
-      "playwright_skip": 420,
+      "http_necessario": 562,
+      "playwright_skip": 421,
       "episodios_tp_encontrados": 17584
     }
   }
