@@ -336,52 +336,132 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-20T20:29:58+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/08/inix-ilha-das-sombras-2023.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-20T20:31:12+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-nossos-tempos-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-20T20:32:12+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-mountainhead-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-20T20:33:11+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-o-ultimo-mergulho-2024.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-20T20:34:12+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-ate-ultima-gota-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-20T20:35:11+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-pronto-falei-2018.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-20T20:36:26+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-sequestro-1971-2024.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-20T20:37:45+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-o-protetor-2-2013.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-20T20:38:45+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-doente-de-amor-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-20T20:39:45+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/08/blog-post.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 38,
-      "ok": 37,
-      "429": 1,
+      "requisicoes": 53,
+      "ok": 43,
+      "429": 10,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 10,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
-      "proxy_hit": 1,
-      "pausas_evitadas": 99,
-      "http_realizados": 0,
-      "playwright_skip": 5,
-      "proxmint_listas": 1,
+      "proxy_fallback": 10,
+      "proxy_hit": 10,
+      "pausas_evitadas": 92,
+      "http_realizados": 7,
+      "playwright_skip": 9,
+      "proxmint_listas": 10,
       "link_em_a_href": 1,
       "link_convertido_w2embed": 0,
-      "multifilme_paginas": 0,
+      "multifilme_paginas": 1,
       "multifilme_arquivos": 0,
       "robo": "filmes",
-      "quando": "2026-12-20T20:19:56+00:00",
-      "duracao_min": 11.4
+      "quando": "2026-12-20T20:40:16+00:00",
+      "duracao_min": 19.1
     },
     "acumulado": {
-      "requisicoes": 993,
-      "ok": 899,
-      "429": 42,
+      "requisicoes": 1046,
+      "ok": 942,
+      "429": 52,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 42,
+      "falhas_definitivas": 52,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 42,
-      "proxy_hit": 42,
-      "pausas_evitadas": 2561,
-      "http_realizados": 14,
-      "playwright_skip": 65,
-      "proxmint_listas": 42,
-      "link_em_a_href": 14,
+      "proxy_fallback": 52,
+      "proxy_hit": 52,
+      "pausas_evitadas": 2653,
+      "http_realizados": 21,
+      "playwright_skip": 74,
+      "proxmint_listas": 52,
+      "link_em_a_href": 15,
       "link_convertido_w2embed": 1,
-      "multifilme_paginas": 1,
+      "multifilme_paginas": 2,
       "multifilme_arquivos": 0
     }
   }
