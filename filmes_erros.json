@@ -590,12 +590,12 @@
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
       "robo": "filmes",
-      "quando": "2026-12-20T02:02:17+00:00",
+      "quando": "2026-12-20T08:11:54+00:00",
       "duracao_min": 8.8
     },
     "acumulado": {
-      "requisicoes": 2679,
-      "ok": 2315,
+      "requisicoes": 2711,
+      "ok": 2347,
       "429": 73,
       "5xx": 0,
       "retries": 3,
