@@ -5,7 +5,7 @@
     "nome_json": "Big Bang: A Teoria - T5E1 – Análise do Reflexo do Skank - 🍿Clau",
     "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
     "capa": "https://image.tmdb.org/t/p/original/zx5DJbzqhQFATMnQP763LBhsL8H.jpg",
-    "tentativas": 4
+    "tentativas": 5
   },
   {
     "arquivo": "armazem_13_t04ep20.html",
@@ -13,7 +13,7 @@
     "nome_json": "Armazém 13 - T4E20 – Episódio 20 - 🍿Clau",
     "url": "https://marcosx7.blogspot.com/2026/03/inix-armazem-13-tp4ep20.html",
     "capa": "https://image.tmdb.org/t/p/original/veIu3hM6z5luuT87yu6h8pA9ppE.jpg",
-    "tentativas": 3
+    "tentativas": 4
   },
   {
     "arquivo": "uma_familia_da_pesada_t02ep03.html",
@@ -109,6 +109,38 @@
     "nome_json": "Mushuku Tensei - T2E5 – Episódio 5 - 🍿Clau",
     "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep05_2.html",
     "capa": "https://image.tmdb.org/t/p/original/81j82xSVO8jXHsHVByQLYm2XZ3s.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "suits_homens_de_terno_t08ep08.html",
+    "stem": "suits_homens_de_terno_t08ep08",
+    "nome_json": "Suits | Homens de Terno - T8E8 – Coral Gables - 🍿Clau",
+    "url": "https://marcosx7.blogspot.com/2026/01/inix-suits-tp8e08.html",
+    "capa": "https://image.tmdb.org/t/p/original/trAOGwksvgHYNpbK4GewbjYQ1pi.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "percy_jackson_e_os_olimpianos_t02ep06.html",
+    "stem": "percy_jackson_e_os_olimpianos_t02ep06",
+    "nome_json": "Percy Jackson e os Olimpianos - T2E6 – Capítulo Seis - 🍿Clau",
+    "url": "https://marcosx7.blogspot.com/2026/01/inix-percy-jackson-e-os-olimpianos_9.html",
+    "capa": "https://image.tmdb.org/t/p/original/5PPjIlgY17DNBqTDnCzZs2p6jM0.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "the_walking_dead_daryl_dixon_t03ep06.html",
+    "stem": "the_walking_dead_daryl_dixon_t03ep06",
+    "nome_json": "The Walking Dead: Daryl Dixon - T3E6 – Caminhos Escuros - 🍿Clau",
+    "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep06.html",
+    "capa": "https://image.tmdb.org/t/p/original/oZzeDMIsUkAnndE9IaP8U8eQSKp.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "the_walking_dead_daryl_dixon_t03ep07.html",
+    "stem": "the_walking_dead_daryl_dixon_t03ep07",
+    "nome_json": "The Walking Dead: Daryl Dixon - T3E7 – O Último Horizonte - 🍿Clau",
+    "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep07_26.html",
+    "capa": "https://image.tmdb.org/t/p/original/oZzeDMIsUkAnndE9IaP8U8eQSKp.jpg",
     "tentativas": 1
   }
 ]
