@@ -1,27 +1,11 @@
 [
   {
-    "arquivo": "suits_homens_de_terno_t08ep08.html",
-    "stem": "suits_homens_de_terno_t08ep08",
-    "nome_json": "Suits | Homens de Terno - T8E8 – Coral Gables - 🍿Clau",
-    "url": "https://marcosx7.blogspot.com/2026/01/inix-suits-tp8e08.html",
-    "capa": "https://image.tmdb.org/t/p/original/trAOGwksvgHYNpbK4GewbjYQ1pi.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "percy_jackson_e_os_olimpianos_t02ep06.html",
-    "stem": "percy_jackson_e_os_olimpianos_t02ep06",
-    "nome_json": "Percy Jackson e os Olimpianos - T2E6 – Capítulo Seis - 🍿Clau",
-    "url": "https://marcosx7.blogspot.com/2026/01/inix-percy-jackson-e-os-olimpianos_9.html",
-    "capa": "https://image.tmdb.org/t/p/original/5PPjIlgY17DNBqTDnCzZs2p6jM0.jpg",
-    "tentativas": 5
-  },
-  {
     "arquivo": "the_walking_dead_daryl_dixon_t03ep06.html",
     "stem": "the_walking_dead_daryl_dixon_t03ep06",
     "nome_json": "The Walking Dead: Daryl Dixon - T3E6 – Caminhos Escuros - 🍿Clau",
     "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep06.html",
     "capa": "https://image.tmdb.org/t/p/original/oZzeDMIsUkAnndE9IaP8U8eQSKp.jpg",
-    "tentativas": 4
+    "tentativas": 5
   },
   {
     "arquivo": "the_walking_dead_daryl_dixon_t03ep07.html",
@@ -29,7 +13,7 @@
     "nome_json": "The Walking Dead: Daryl Dixon - T3E7 – O Último Horizonte - 🍿Clau",
     "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep07_26.html",
     "capa": "https://image.tmdb.org/t/p/original/oZzeDMIsUkAnndE9IaP8U8eQSKp.jpg",
-    "tentativas": 4
+    "tentativas": 5
   },
   {
     "arquivo": "uma_familia_da_pesada_t02ep15.html",
@@ -37,7 +21,7 @@
     "nome_json": "Uma Família da Pesada - T2E15 – Droga, Janet - 🍿Clau",
     "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
     "capa": "https://image.tmdb.org/t/p/original/dzO0fsOsyKYxizjwHS7qlUZ1lhx.jpg",
-    "tentativas": 3
+    "tentativas": 4
   },
   {
     "arquivo": "uma_familia_da_pesada_t02ep17.html",
@@ -45,7 +29,7 @@
     "nome_json": "Uma Família da Pesada - T2E17 – Sexy Demais Para o Meu Corpo - 🍿Clau",
     "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e17.html",
     "capa": "https://image.tmdb.org/t/p/original/dzO0fsOsyKYxizjwHS7qlUZ1lhx.jpg",
-    "tentativas": 3
+    "tentativas": 4
   },
   {
     "arquivo": "os_abandonados_t01ep07.html",
@@ -517,6 +501,14 @@
     "nome_json": "Caçador de Demônios - T1E3 – Episódio 3 - 🍿Clau",
     "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e03_6.html",
     "capa": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPEE7fLy48W-apGzinuCUhFTOqV5mch5KI939h6i7TPOOuSvHMawI1CNQnGMszNYWOhV8DVGb2Z_M4LYefBlKpcV-bIIjsTfDpGbrI8-7ilI_X31lUy46gY24XmuJl7NGNL_-O4I79gaxzV2hPgWK0qKe5WLgUdu6l66VFI89m9FvKMYdbnMJGmRjr50M/s320/ix1TAQUxrH87svQGE2mW7Eo6EOd.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "star_contra_as_forcas_do_mal_t02ep12.html",
+    "stem": "star_contra_as_forcas_do_mal_t02ep12",
+    "nome_json": "Star Contra as Forças do Mal - T2E12 – \"Matemagia\" - 🍿Clau",
+    "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e12_14.html",
+    "capa": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhM8c2-vxKS1TAYgoPXP_TaoK8sRsgBRa64r5Cv3Og0qAnA5_aezU1Phv_4AtxuqebT5hCN-VKfRMK3GwzrWSO_bKCQJnc7Uk3Akqabhe9ABFsDnVHM-4cONFQASP-bkZuxG045ExKTITR4f1F6whqfCUILxQ_FqFvKhE9mZgZYImOva_MQZ5glM0yWSUQ/s320/7bUrAlKnMJG4IRdFgjSrTatM072-1.jpg",
     "tentativas": 1
   }
 ]

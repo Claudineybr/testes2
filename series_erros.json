@@ -2,60 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-21T00:34:38+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep13.html",
-      "novo": "dead_like_me_t01ep13.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x13.mp4"
-    },
-    {
-      "quando": "2026-12-21T00:35:08+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp1e14.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-21T00:36:09+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep14.html",
-      "novo": "dead_like_me_t01ep14.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x14.mp4"
-    },
-    {
-      "quando": "2026-12-21T00:36:38+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp2e01.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-21T00:37:40+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep01.html",
-      "ocupante": "dead_like_me_t02ep01.html",
-      "nome_ocupante": "Dead Like Me - T2E1 – Pilot (Piloto) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E1 – Entra o Palhaço - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x1.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x1.mp4"
-    },
-    {
-      "quando": "2026-12-21T00:38:08+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep03.html",
-      "ocupante": "dead_like_me_t02ep03.html",
-      "nome_ocupante": "Dead Like Me - T2E3 – Curious George (A curiosidade matou o gato) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E3 – História Fantasma - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x3.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x3.mp4"
-    },
-    {
       "quando": "2026-12-21T00:38:35+00:00",
       "tipo": "http_esgotado",
       "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp2e04.html",
@@ -4736,53 +4682,103 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2026/01/inix-suits-tp8e08.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-21T09:29:09+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e01_57.html",
+      "numero_href": 1,
+      "numero_texto": 2,
+      "texto": "Episódio 2 - Escola de Magia / O Monstro do Baú"
+    },
+    {
+      "quando": "2026-12-21T09:29:09+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e06_19.html",
+      "numero_href": 6,
+      "numero_texto": 7,
+      "texto": "Episódio 7 - \"Dia de Tênis\""
+    },
+    {
+      "quando": "2026-12-21T09:29:09+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e01_57.html",
+      "numero_href": 1,
+      "numero_texto": 2,
+      "texto": "Episódio 2 - Escola de Magia / O Monstro do Baú"
+    },
+    {
+      "quando": "2026-12-21T09:29:09+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e06_19.html",
+      "numero_href": 6,
+      "numero_texto": 7,
+      "texto": "Episódio 7 - \"Dia de Tênis\""
+    },
+    {
+      "quando": "2026-12-21T09:31:51+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-21T09:40:12+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 74,
-      "ok": 32,
-      "429": 2,
+      "requisicoes": 60,
+      "ok": 39,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 2,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 2,
+      "proxy_fallback": 1,
       "proxy_hit": 0,
-      "proxmint_listas": 2,
+      "proxmint_listas": 1,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 24,
+      "skip_perfeito": 76,
       "feed_hit": 0,
-      "http_necessario": 2,
-      "playwright_skip": 0,
+      "http_necessario": 8,
+      "playwright_skip": 7,
       "episodios_tp_encontrados": 154,
       "robo": "series",
-      "quando": "2026-12-21T09:19:10+00:00",
-      "duracao_min": 28.8
+      "quando": "2026-12-21T09:40:12+00:00",
+      "duracao_min": 19.8
     },
     "acumulado": {
-      "requisicoes": 2194,
-      "ok": 985,
-      "429": 132,
+      "requisicoes": 2254,
+      "ok": 1024,
+      "429": 133,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 132,
+      "falhas_definitivas": 133,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 132,
+      "proxy_fallback": 133,
       "proxy_hit": 83,
-      "proxmint_listas": 132,
+      "proxmint_listas": 133,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 7022,
+      "skip_perfeito": 7098,
       "feed_hit": 0,
-      "http_necessario": 338,
-      "playwright_skip": 172,
-      "episodios_tp_encontrados": 19722
+      "http_necessario": 346,
+      "playwright_skip": 179,
+      "episodios_tp_encontrados": 19876
     }
   }
 }
