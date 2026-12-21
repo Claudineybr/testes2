@@ -2,25 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-21T00:38:35+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp2e04.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-21T00:39:37+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep04.html",
-      "ocupante": "dead_like_me_t02ep04.html",
-      "nome_ocupante": "Dead Like Me - T2E4 – Reapercussions (Repercussões de ceifador) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E4 – A Margem Rasa - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x4.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x4.mp4"
-    },
-    {
       "quando": "2026-12-21T00:40:05+00:00",
       "tipo": "slot_ocupado",
       "url": "",
@@ -4732,12 +4713,26 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-21T16:41:47+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-21T16:50:38+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 60,
-      "ok": 39,
+      "requisicoes": 57,
+      "ok": 36,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -4750,34 +4745,34 @@
       "proxmint_listas": 1,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 76,
+      "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 8,
-      "playwright_skip": 7,
-      "episodios_tp_encontrados": 154,
+      "http_necessario": 5,
+      "playwright_skip": 4,
+      "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-21T09:40:12+00:00",
-      "duracao_min": 19.8
+      "quando": "2026-12-21T16:50:38+00:00",
+      "duracao_min": 19.5
     },
     "acumulado": {
-      "requisicoes": 2254,
-      "ok": 1024,
-      "429": 133,
+      "requisicoes": 2311,
+      "ok": 1060,
+      "429": 134,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 133,
+      "falhas_definitivas": 134,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 133,
+      "proxy_fallback": 134,
       "proxy_hit": 83,
-      "proxmint_listas": 133,
+      "proxmint_listas": 134,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 7098,
       "feed_hit": 0,
-      "http_necessario": 346,
-      "playwright_skip": 179,
+      "http_necessario": 351,
+      "playwright_skip": 183,
       "episodios_tp_encontrados": 19876
     }
   }
