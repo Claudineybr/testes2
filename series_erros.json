@@ -2,93 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-20T23:43:02+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/06/arc-era-uma-vez-tp01ep22-2011.html7",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-20T23:53:04+00:00",
-      "tipo": "rate_limit",
-      "url": "https://marcosx7.blogspot.com/2025/06/arc-era-uma-vez-tp01ep22-2011.html7",
-      "serie": "https://www.vini7xgrave.site/2025/06/inix-era-uma-vezonce-upon-time-2011.html"
-    },
-    {
-      "quando": "2026-12-20T23:53:04+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-era-uma-vezonce-upon-time-2011.html",
-      "seguidos": 1
-    },
-    {
-      "quando": "2026-12-20T23:54:59+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/berserk-1-temporada-episodio-1.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp1e02_12.html",
-      "numero_href": 2,
-      "numero_texto": 3,
-      "texto": "Episódio 3. A Noite dos Milagres"
-    },
-    {
-      "quando": "2026-12-20T23:54:59+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/berserk-1-temporada-episodio-1.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp1e02_12.html",
-      "numero_href": 2,
-      "numero_texto": 3,
-      "texto": "Episódio 3. A Noite dos Milagres"
-    },
-    {
-      "quando": "2026-12-20T23:55:20+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-kakegurui-2017.html",
-      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp2e07.html",
-      "numero_href": 7,
-      "numero_texto": 6,
-      "texto": "Episódio 6. A Garota de Hollywood"
-    },
-    {
-      "quando": "2026-12-20T23:55:20+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-kakegurui-2017.html",
-      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp2e07.html",
-      "numero_href": 7,
-      "numero_texto": 6,
-      "texto": "Episódio 6. A Garota de Hollywood"
-    },
-    {
-      "quando": "2026-12-20T23:55:20+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-kakegurui-2017.html",
-      "slug": "kakegurui",
-      "problemas": [
-        "T1E1 aparece 2x com URLs diferentes",
-        "T1E2 aparece 2x com URLs diferentes",
-        "T2: faltam episódios [1, 2]"
-      ],
-      "encontrado": {
-        "T1": 14,
-        "T2": 10
-      }
-    },
-    {
-      "quando": "2026-12-20T23:58:23+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e03.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-21T00:01:22+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e07.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2026-12-21T00:04:14+00:00",
       "tipo": "http_esgotado",
       "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e10.html",
@@ -4747,53 +4660,131 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-21T07:50:29+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e01_57.html",
+      "numero_href": 1,
+      "numero_texto": 2,
+      "texto": "Episódio 2 - Escola de Magia / O Monstro do Baú"
+    },
+    {
+      "quando": "2026-12-21T07:50:29+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e06_19.html",
+      "numero_href": 6,
+      "numero_texto": 7,
+      "texto": "Episódio 7 - \"Dia de Tênis\""
+    },
+    {
+      "quando": "2026-12-21T07:50:29+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e01_57.html",
+      "numero_href": 1,
+      "numero_texto": 2,
+      "texto": "Episódio 2 - Escola de Magia / O Monstro do Baú"
+    },
+    {
+      "quando": "2026-12-21T07:50:29+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e06_19.html",
+      "numero_href": 6,
+      "numero_texto": 7,
+      "texto": "Episódio 7 - \"Dia de Tênis\""
+    },
+    {
+      "quando": "2026-12-21T07:50:29+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e12_14.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-21T07:59:19+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e12_14.html",
+      "serie": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html"
+    },
+    {
+      "quando": "2026-12-21T07:59:19+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "seguidos": 1
+    },
+    {
+      "quando": "2026-12-21T08:04:05+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2024/10/inix-minority-report-nova-lei-14.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-21T08:07:57+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2026/01/inix-suits-tp8e08.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-21T08:18:24+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2026/01/inix-suits-tp8e08.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 85,
-      "ok": 42,
+      "requisicoes": 79,
+      "ok": 34,
       "429": 3,
       "5xx": 0,
       "retries": 0,
       "falhas_definitivas": 3,
       "html_invalido": 0,
-      "serie_inconsistente": 5,
+      "serie_inconsistente": 0,
       "conflitos": 0,
       "proxy_fallback": 3,
       "proxy_hit": 1,
       "proxmint_listas": 3,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 98,
+      "skip_perfeito": 24,
       "feed_hit": 0,
-      "http_necessario": 10,
-      "playwright_skip": 8,
-      "episodios_tp_encontrados": 822,
+      "http_necessario": 2,
+      "playwright_skip": 0,
+      "episodios_tp_encontrados": 154,
       "robo": "series",
-      "quando": "2026-12-21T07:40:30+00:00",
-      "duracao_min": 40.5
+      "quando": "2026-12-21T08:18:24+00:00",
+      "duracao_min": 36.7
     },
     "acumulado": {
-      "requisicoes": 1967,
-      "ok": 887,
-      "429": 125,
+      "requisicoes": 2046,
+      "ok": 921,
+      "429": 128,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 125,
+      "falhas_definitivas": 128,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 125,
-      "proxy_hit": 82,
-      "proxmint_listas": 125,
+      "proxy_fallback": 128,
+      "proxy_hit": 83,
+      "proxmint_listas": 128,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 6950,
+      "skip_perfeito": 6974,
       "feed_hit": 0,
-      "http_necessario": 332,
+      "http_necessario": 334,
       "playwright_skip": 172,
-      "episodios_tp_encontrados": 19260
+      "episodios_tp_encontrados": 19414
     }
   }
 }
