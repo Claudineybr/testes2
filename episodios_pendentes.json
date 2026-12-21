@@ -1,91 +1,11 @@
 [
   {
-    "arquivo": "marvel_punho_de_ferro_t02ep01.html",
-    "stem": "marvel_punho_de_ferro_t02ep01",
-    "nome_json": "Marvel - Punho de Ferro - T2E1 – A Fúria do Punho de Ferro - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e01.html",
-    "capa": "https://image.tmdb.org/t/p/original/qRs4CY1ujtheAilVlwHEPZzNQqk.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "marvel_punho_de_ferro_t02ep02.html",
-    "stem": "marvel_punho_de_ferro_t02ep02",
-    "nome_json": "Marvel - Punho de Ferro - T2E2 – A Cidade não é para Queimar - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e02.html",
-    "capa": "https://image.tmdb.org/t/p/original/qRs4CY1ujtheAilVlwHEPZzNQqk.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "marvel_punho_de_ferro_t02ep03.html",
-    "stem": "marvel_punho_de_ferro_t02ep03",
-    "nome_json": "Marvel - Punho de Ferro - T2E3 – Este Segredo Mortal - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e03.html",
-    "capa": "https://image.tmdb.org/t/p/original/qRs4CY1ujtheAilVlwHEPZzNQqk.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "marvel_punho_de_ferro_t02ep04.html",
-    "stem": "marvel_punho_de_ferro_t02ep04",
-    "nome_json": "Marvel - Punho de Ferro - T2E4 – Alvo: Punho de Ferro - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e04.html",
-    "capa": "https://image.tmdb.org/t/p/original/qRs4CY1ujtheAilVlwHEPZzNQqk.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "marvel_punho_de_ferro_t02ep05.html",
-    "stem": "marvel_punho_de_ferro_t02ep05",
-    "nome_json": "Marvel - Punho de Ferro - T2E5 – Coração do Dragão - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e05.html",
-    "capa": "https://image.tmdb.org/t/p/original/qRs4CY1ujtheAilVlwHEPZzNQqk.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "marvel_punho_de_ferro_t02ep06.html",
-    "stem": "marvel_punho_de_ferro_t02ep06",
-    "nome_json": "Marvel - Punho de Ferro - T2E6 – O Dragão Morre ao Amanhecer - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e06.html",
-    "capa": "https://image.tmdb.org/t/p/original/qRs4CY1ujtheAilVlwHEPZzNQqk.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "marvel_punho_de_ferro_t02ep07.html",
-    "stem": "marvel_punho_de_ferro_t02ep07",
-    "nome_json": "Marvel - Punho de Ferro - T2E7 – Manhã da Mente - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e07.html",
-    "capa": "https://image.tmdb.org/t/p/original/qRs4CY1ujtheAilVlwHEPZzNQqk.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "marvel_punho_de_ferro_t02ep08.html",
-    "stem": "marvel_punho_de_ferro_t02ep08",
-    "nome_json": "Marvel - Punho de Ferro - T2E8 – Cidade à Beira da Vingança - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e08.html",
-    "capa": "https://image.tmdb.org/t/p/original/qRs4CY1ujtheAilVlwHEPZzNQqk.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "marvel_punho_de_ferro_t02ep09.html",
-    "stem": "marvel_punho_de_ferro_t02ep09",
-    "nome_json": "Marvel - Punho de Ferro - T2E9 – Guerra sem Fim - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e09.html",
-    "capa": "https://image.tmdb.org/t/p/original/qRs4CY1ujtheAilVlwHEPZzNQqk.jpg",
-    "tentativas": 5
-  },
-  {
-    "arquivo": "marvel_punho_de_ferro_t02ep10.html",
-    "stem": "marvel_punho_de_ferro_t02ep10",
-    "nome_json": "Marvel - Punho de Ferro - T2E10 – Um Duelo de Ferro - 🍿Clau",
-    "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e10.html",
-    "capa": "https://image.tmdb.org/t/p/original/qRs4CY1ujtheAilVlwHEPZzNQqk.jpg",
-    "tentativas": 5
-  },
-  {
     "arquivo": "mushuku_tensei_t02ep05.html",
     "stem": "mushuku_tensei_t02ep05",
     "nome_json": "Mushuku Tensei - T2E5 – Episódio 5 - 🍿Clau",
     "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep05_2.html",
     "capa": "https://image.tmdb.org/t/p/original/81j82xSVO8jXHsHVByQLYm2XZ3s.jpg",
-    "tentativas": 3
+    "tentativas": 4
   },
   {
     "arquivo": "suits_homens_de_terno_t08ep08.html",
@@ -93,7 +13,7 @@
     "nome_json": "Suits | Homens de Terno - T8E8 – Coral Gables - 🍿Clau",
     "url": "https://marcosx7.blogspot.com/2026/01/inix-suits-tp8e08.html",
     "capa": "https://image.tmdb.org/t/p/original/trAOGwksvgHYNpbK4GewbjYQ1pi.jpg",
-    "tentativas": 2
+    "tentativas": 3
   },
   {
     "arquivo": "percy_jackson_e_os_olimpianos_t02ep06.html",
@@ -101,7 +21,7 @@
     "nome_json": "Percy Jackson e os Olimpianos - T2E6 – Capítulo Seis - 🍿Clau",
     "url": "https://marcosx7.blogspot.com/2026/01/inix-percy-jackson-e-os-olimpianos_9.html",
     "capa": "https://image.tmdb.org/t/p/original/5PPjIlgY17DNBqTDnCzZs2p6jM0.jpg",
-    "tentativas": 2
+    "tentativas": 3
   },
   {
     "arquivo": "the_walking_dead_daryl_dixon_t03ep06.html",
@@ -565,6 +485,14 @@
     "nome_json": "Bob Esponja Calça Quadrada - T3E13 – O Amigo Invisível / Pat Morador de Rua - 🍿Clau",
     "url": "https://viniseries3.blogspot.com/2025/04/inix-tp3e13.html",
     "capa": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhm3LyraZyeD4_N-wFbzgql9rbx_SCyAJ7CEyllVMitHJB2NxgfCEdr-jjWV5SPyhKLXwsvfvmYuik37sgTNrBKvkwD8lT92Q_rj11mA9iLa-PuuKP3iMHNvzc-s4YXtRp2gnnDhLad_03pQUx661HoFi007dP2G2zG0wdH9UBeTDpeK0jueD87MMFXoPQ/s320/doThxij6TrpQmRdIZda8SjVcH5C.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "game_of_thrones_got_t02ep06.html",
+    "stem": "game_of_thrones_got_t02ep06",
+    "nome_json": "Game of Thrones (GOT) - T2E6 – Os Velhos Deuses e os Novos - 🍿Clau",
+    "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e06_23.html",
+    "capa": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHWtW01TaBbNQEFZe-pWHGbCNX5xmroEgoptqlP6TmsD14mFeWiL-7G_N7w-ZMS6rcqJY-nN6aUkbi3n3iYAUxUxWZGBlBP65mMLA8TutgKqTLpqlr3NZ8Jv9DPyr6xeMzR_HWe_ziOGUC80HWA3nFzyj7tVr_bhbMkdeJ2OrXbwWDgJQVg2JT2J-AX7A/s320/nwFFvIpBpW3SNrAA4zmOv9gsIa1.jpg",
     "tentativas": 1
   }
 ]
