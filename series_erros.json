@@ -2,78 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-21T00:29:23+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep07.html",
-      "novo": "dead_like_me_t01ep07.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x7.mp4"
-    },
-    {
-      "quando": "2026-12-21T00:29:42+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp1e08.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-21T00:30:12+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep08.html",
-      "novo": "dead_like_me_t01ep08.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x8.mp4"
-    },
-    {
-      "quando": "2026-12-21T00:30:41+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp1e09.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-21T00:31:43+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep09.html",
-      "novo": "dead_like_me_t01ep09.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x9.mp4"
-    },
-    {
-      "quando": "2026-12-21T00:32:12+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp1e10.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-21T00:33:12+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep10.html",
-      "novo": "dead_like_me_t01ep10.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x10.mp4"
-    },
-    {
-      "quando": "2026-12-21T00:33:41+00:00",
-      "tipo": "remapeamento_bloqueado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep11.html",
-      "novo": "dead_like_me_t01ep11.html",
-      "link": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x11.mp4"
-    },
-    {
-      "quando": "2026-12-21T00:34:09+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp1e13.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2026-12-21T00:34:38+00:00",
       "tipo": "remapeamento_bloqueado",
       "url": "",
@@ -4738,6 +4666,76 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2026/01/inix-suits-tp8e08.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-21T08:59:10+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e01_57.html",
+      "numero_href": 1,
+      "numero_texto": 2,
+      "texto": "Episódio 2 - Escola de Magia / O Monstro do Baú"
+    },
+    {
+      "quando": "2026-12-21T08:59:10+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e06_19.html",
+      "numero_href": 6,
+      "numero_texto": 7,
+      "texto": "Episódio 7 - \"Dia de Tênis\""
+    },
+    {
+      "quando": "2026-12-21T08:59:10+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e01_57.html",
+      "numero_href": 1,
+      "numero_texto": 2,
+      "texto": "Episódio 2 - Escola de Magia / O Monstro do Baú"
+    },
+    {
+      "quando": "2026-12-21T08:59:10+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e06_19.html",
+      "numero_href": 6,
+      "numero_texto": 7,
+      "texto": "Episódio 7 - \"Dia de Tênis\""
+    },
+    {
+      "quando": "2026-12-21T08:59:10+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e12_14.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-21T09:07:37+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e12_14.html",
+      "serie": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html"
+    },
+    {
+      "quando": "2026-12-21T09:07:37+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
+      "seguidos": 1
+    },
+    {
+      "quando": "2026-12-21T09:09:08+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2026/01/inix-suits-tp8e08.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-21T09:19:10+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2026/01/inix-suits-tp8e08.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4762,29 +4760,29 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 154,
       "robo": "series",
-      "quando": "2026-12-21T08:49:20+00:00",
-      "duracao_min": 29.6
+      "quando": "2026-12-21T09:19:10+00:00",
+      "duracao_min": 28.8
     },
     "acumulado": {
-      "requisicoes": 2120,
-      "ok": 953,
-      "429": 130,
+      "requisicoes": 2194,
+      "ok": 985,
+      "429": 132,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 130,
+      "falhas_definitivas": 132,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 130,
+      "proxy_fallback": 132,
       "proxy_hit": 83,
-      "proxmint_listas": 130,
+      "proxmint_listas": 132,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 6998,
+      "skip_perfeito": 7022,
       "feed_hit": 0,
-      "http_necessario": 336,
+      "http_necessario": 338,
       "playwright_skip": 172,
-      "episodios_tp_encontrados": 19568
+      "episodios_tp_encontrados": 19722
     }
   }
 }
