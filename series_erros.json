@@ -2,28 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-21T00:43:04+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep07.html",
-      "ocupante": "dead_like_me_t02ep07.html",
-      "nome_ocupante": "Dead Like Me - T2E7 – Reaper Madness (Loucura de ceifador) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E7 – Ritos de Passagem - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x7.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x7.mp4"
-    },
-    {
-      "quando": "2026-12-21T00:43:32+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep08.html",
-      "ocupante": "dead_like_me_t02ep08.html",
-      "nome_ocupante": "Dead Like Me - T2E8 – A Cook (Um cozinheiro) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E8 – O Artista da Fuga - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x8.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x8.mp4"
-    },
-    {
       "quando": "2026-12-21T00:43:59+00:00",
       "tipo": "slot_ocupado",
       "url": "",
@@ -4717,12 +4695,26 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-22T12:07:36+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-22T12:15:50+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 56,
-      "ok": 35,
+      "requisicoes": 53,
+      "ok": 32,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -4737,31 +4729,31 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 4,
-      "playwright_skip": 3,
+      "http_necessario": 1,
+      "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-22T04:20:42+00:00",
-      "duracao_min": 18.5
+      "quando": "2026-12-22T12:15:50+00:00",
+      "duracao_min": 17.4
     },
     "acumulado": {
-      "requisicoes": 2420,
-      "ok": 1127,
-      "429": 136,
+      "requisicoes": 2473,
+      "ok": 1159,
+      "429": 137,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 136,
+      "falhas_definitivas": 137,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 136,
+      "proxy_fallback": 137,
       "proxy_hit": 83,
-      "proxmint_listas": 136,
+      "proxmint_listas": 137,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 7098,
       "feed_hit": 0,
-      "http_necessario": 356,
+      "http_necessario": 357,
       "playwright_skip": 186,
       "episodios_tp_encontrados": 19876
     }
