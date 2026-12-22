@@ -2,25 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-21T00:44:46+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp2e11.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-21T00:45:47+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep11.html",
-      "ocupante": "dead_like_me_t02ep11.html",
-      "nome_ocupante": "Dead Like Me - T2E11 – The Bicycle Thief (Ladra de bicicleta) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E11 – Cinzas ao Vento - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x11.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x11.mp4"
-    },
-    {
       "quando": "2026-12-21T00:46:16+00:00",
       "tipo": "http_esgotado",
       "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp2e13.html",
@@ -4701,6 +4682,20 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-22T23:47:59+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-22T23:56:10+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4725,27 +4720,27 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-22T18:56:02+00:00",
-      "duracao_min": 17.2
+      "quando": "2026-12-22T23:56:10+00:00",
+      "duracao_min": 17.3
     },
     "acumulado": {
-      "requisicoes": 2526,
-      "ok": 1191,
-      "429": 138,
+      "requisicoes": 2579,
+      "ok": 1223,
+      "429": 139,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 138,
+      "falhas_definitivas": 139,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 138,
+      "proxy_fallback": 139,
       "proxy_hit": 83,
-      "proxmint_listas": 138,
+      "proxmint_listas": 139,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 7098,
       "feed_hit": 0,
-      "http_necessario": 358,
+      "http_necessario": 359,
       "playwright_skip": 186,
       "episodios_tp_encontrados": 19876
     }
