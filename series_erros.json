@@ -2,28 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-21T00:43:59+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep09.html",
-      "ocupante": "dead_like_me_t02ep09.html",
-      "nome_ocupante": "Dead Like Me - T2E9 – Sunday Mornings (Manhã de domingo) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E9 – Fica Quieto, Meu Coração - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x9.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x9.mp4"
-    },
-    {
-      "quando": "2026-12-21T00:44:24+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep10.html",
-      "ocupante": "dead_like_me_t02ep10.html",
-      "nome_ocupante": "Dead Like Me - T2E10 – Business Unfinished (Negócios inacabados) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E10 – Desafiando a Morte - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x10.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x10.mp4"
-    },
-    {
       "quando": "2026-12-21T00:44:46+00:00",
       "tipo": "http_esgotado",
       "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp2e11.html",
@@ -4709,6 +4687,20 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-22T18:48:00+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-22T18:56:02+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4733,27 +4725,27 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-22T12:15:50+00:00",
-      "duracao_min": 17.4
+      "quando": "2026-12-22T18:56:02+00:00",
+      "duracao_min": 17.2
     },
     "acumulado": {
-      "requisicoes": 2473,
-      "ok": 1159,
-      "429": 137,
+      "requisicoes": 2526,
+      "ok": 1191,
+      "429": 138,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 137,
+      "falhas_definitivas": 138,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 137,
+      "proxy_fallback": 138,
       "proxy_hit": 83,
-      "proxmint_listas": 137,
+      "proxmint_listas": 138,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 7098,
       "feed_hit": 0,
-      "http_necessario": 357,
+      "http_necessario": 358,
       "playwright_skip": 186,
       "episodios_tp_encontrados": 19876
     }
