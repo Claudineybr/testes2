@@ -2,25 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-21T00:46:16+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp2e13.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-21T00:47:17+00:00",
-      "tipo": "slot_ocupado",
-      "url": "",
-      "arquivo": "dead_like_me_t02ep13.html",
-      "ocupante": "dead_like_me_t02ep13.html",
-      "nome_ocupante": "Dead Like Me - T2E13 – Vacation (Férias) - 🍿Clau",
-      "nome_novo": "Dead Like Me - T2E13 – Última Chamada - 🍿Clau",
-      "link_ocupante": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/1x13.mp4",
-      "link_novo": "http://shd1.oneplayer.site/y45y456y45y54eytg345t4rfwserdfwe4rtrf34t65435redso/SHD1/2566/2x13.mp4"
-    },
-    {
       "quando": "2026-12-21T00:47:46+00:00",
       "tipo": "http_esgotado",
       "url": "https://viniraveon.blogspot.com/2025/08/inix-dead-like-me-tp2e14.html",
@@ -4696,6 +4677,20 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-23T04:37:53+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-23T04:46:06+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4720,27 +4715,27 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-22T23:56:10+00:00",
-      "duracao_min": 17.3
+      "quando": "2026-12-23T04:46:06+00:00",
+      "duracao_min": 17.4
     },
     "acumulado": {
-      "requisicoes": 2579,
-      "ok": 1223,
-      "429": 139,
+      "requisicoes": 2632,
+      "ok": 1255,
+      "429": 140,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 139,
+      "falhas_definitivas": 140,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 139,
+      "proxy_fallback": 140,
       "proxy_hit": 83,
-      "proxmint_listas": 139,
+      "proxmint_listas": 140,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 7098,
       "feed_hit": 0,
-      "http_necessario": 359,
+      "http_necessario": 360,
       "playwright_skip": 186,
       "episodios_tp_encontrados": 19876
     }
