@@ -2,24 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-21T00:49:07+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-overlord-2017.html",
-      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp1e11_93.html",
-      "numero_href": 11,
-      "numero_texto": 12,
-      "texto": "Episódio 12. A Valquíria Sanguinária"
-    },
-    {
-      "quando": "2026-12-21T00:49:07+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-overlord-2017.html",
-      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp1e11_93.html",
-      "numero_href": 11,
-      "numero_texto": 12,
-      "texto": "Episódio 12. A Valquíria Sanguinária"
-    },
-    {
       "quando": "2026-12-21T00:49:16+00:00",
       "tipo": "http_esgotado",
       "url": "https://viniraveon.blogspot.com/2025/06/inix-tp3e01_10.html",
@@ -4686,6 +4668,20 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-23T18:42:29+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-23T18:50:31+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4710,27 +4706,27 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-23T12:01:33+00:00",
-      "duracao_min": 17.2
+      "quando": "2026-12-23T18:50:31+00:00",
+      "duracao_min": 17.1
     },
     "acumulado": {
-      "requisicoes": 2685,
-      "ok": 1287,
-      "429": 141,
+      "requisicoes": 2738,
+      "ok": 1319,
+      "429": 142,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 141,
+      "falhas_definitivas": 142,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 141,
+      "proxy_fallback": 142,
       "proxy_hit": 83,
-      "proxmint_listas": 141,
+      "proxmint_listas": 142,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 7098,
       "feed_hit": 0,
-      "http_necessario": 361,
+      "http_necessario": 362,
       "playwright_skip": 186,
       "episodios_tp_encontrados": 19876
     }
