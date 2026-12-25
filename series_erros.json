@@ -2,22 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-21T01:20:04+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/05/inix-tp1e02_7.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-21T01:21:31+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/05/inix-tp1e04_7.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2026-12-21T01:24:53+00:00",
       "tipo": "http_esgotado",
       "url": "https://viniraveon.blogspot.com/2025/05/inix-tp2e01_7.html",
@@ -4660,12 +4644,26 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp02ep01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-25T23:18:09+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-25T23:26:52+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 53,
-      "ok": 32,
+      "requisicoes": 57,
+      "ok": 36,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -4680,32 +4678,32 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 1,
-      "playwright_skip": 0,
+      "http_necessario": 5,
+      "playwright_skip": 4,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-25T18:30:51+00:00",
-      "duracao_min": 17.8
+      "quando": "2026-12-25T23:26:52+00:00",
+      "duracao_min": 19.4
     },
     "acumulado": {
-      "requisicoes": 3233,
-      "ok": 1667,
-      "429": 149,
+      "requisicoes": 3290,
+      "ok": 1703,
+      "429": 150,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 149,
+      "falhas_definitivas": 150,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 149,
+      "proxy_fallback": 150,
       "proxy_hit": 83,
-      "proxmint_listas": 149,
+      "proxmint_listas": 150,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 7098,
       "feed_hit": 0,
-      "http_necessario": 461,
-      "playwright_skip": 278,
+      "http_necessario": 466,
+      "playwright_skip": 282,
       "episodios_tp_encontrados": 19876
     }
   }
