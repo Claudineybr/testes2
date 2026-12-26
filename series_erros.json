@@ -2,22 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-21T01:33:20+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/05/inix-tp2e06_7.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-21T01:35:19+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/05/inix-tp2e07_7.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2026-12-21T01:37:20+00:00",
       "tipo": "http_esgotado",
       "url": "https://marcosx7.blogspot.com/2025/05/arc-lucifer-tp03ep14.html",
@@ -4654,6 +4638,20 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp02ep01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-26T16:44:25+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp02ep01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-26T16:52:47+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp02ep01.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4678,27 +4676,27 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-26T10:45:24+00:00",
-      "duracao_min": 17.7
+      "quando": "2026-12-26T16:52:47+00:00",
+      "duracao_min": 17.5
     },
     "acumulado": {
-      "requisicoes": 3396,
-      "ok": 1767,
-      "429": 152,
+      "requisicoes": 3449,
+      "ok": 1799,
+      "429": 153,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 152,
+      "falhas_definitivas": 153,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 113,
-      "proxy_fallback": 152,
+      "proxy_fallback": 153,
       "proxy_hit": 83,
-      "proxmint_listas": 152,
+      "proxmint_listas": 153,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 7098,
       "feed_hit": 0,
-      "http_necessario": 468,
+      "http_necessario": 469,
       "playwright_skip": 282,
       "episodios_tp_encontrados": 19876
     }
