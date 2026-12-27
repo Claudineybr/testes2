@@ -581,53 +581,207 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20_13.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-27T17:12:46+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2026/02/inix-o-cuco-de-cristal-2025.html",
+      "href": "https://viniraveon.blogspot.com/2026/02/inix-o-cuco-de-cristal-tp1e01_9.html",
+      "numero_href": 1,
+      "numero_texto": 2,
+      "texto": "Episódio 2 –"
+    },
+    {
+      "quando": "2026-12-27T17:12:46+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2026/02/inix-o-cuco-de-cristal-2025.html",
+      "href": "https://viniraveon.blogspot.com/2026/02/inix-o-cuco-de-cristal-tp1e01_9.html",
+      "numero_href": 1,
+      "numero_texto": 2,
+      "texto": "Episódio 2 –"
+    },
+    {
+      "quando": "2026-12-27T17:15:20+00:00",
+      "tipo": "remapeamento_bloqueado",
+      "url": "",
+      "arquivo": "percy_jackson_e_os_olimpianos_t01ep04.html",
+      "novo": "percy_jackson_e_os_olimpianos_t02ep04.html",
+      "link": "https://cdn3.playmycnvs.com/Percy%20Jackson%20e%20os%20Olimpianos%20S01%20E04_103540.mp4"
+    },
+    {
+      "quando": "2026-12-27T17:15:58+00:00",
+      "tipo": "slot_ocupado",
+      "url": "",
+      "arquivo": "doctor_who_t01ep01.html",
+      "ocupante": "doctor_who_t01ep01.html",
+      "nome_ocupante": "Doctor Who - T1E1 - 🍿Clau",
+      "nome_novo": "Doctor Who - T1E1 – Episódio 1 - 🍿Clau",
+      "link_ocupante": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E01_57243.mp4",
+      "link_novo": "https://cdn3.playmycnvs.com/Doctor%20Who%20S01%20E01_57243.mp4"
+    },
+    {
+      "quando": "2026-12-27T17:16:13+00:00",
+      "tipo": "slot_ocupado",
+      "url": "",
+      "arquivo": "doctor_who_t01ep02.html",
+      "ocupante": "doctor_who_t01ep02.html",
+      "nome_ocupante": "Doctor Who - T1E2 - 🍿Clau",
+      "nome_novo": "Doctor Who - T1E2 – Episódio 2 - 🍿Clau",
+      "link_ocupante": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E02_57243.mp4",
+      "link_novo": "https://cdn3.playmycnvs.com/Doctor%20Who%20S01%20E02_57243.mp4"
+    },
+    {
+      "quando": "2026-12-27T17:16:28+00:00",
+      "tipo": "slot_ocupado",
+      "url": "",
+      "arquivo": "doctor_who_t01ep03.html",
+      "ocupante": "doctor_who_t01ep03.html",
+      "nome_ocupante": "Doctor Who - T1E3 - 🍿Clau",
+      "nome_novo": "Doctor Who - T1E3 – Episódio 3 - 🍿Clau",
+      "link_ocupante": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E03_57243.mp4",
+      "link_novo": "https://cdn3.playmycnvs.com/Doctor%20Who%20S01%20E03_57243.mp4"
+    },
+    {
+      "quando": "2026-12-27T17:16:43+00:00",
+      "tipo": "slot_ocupado",
+      "url": "",
+      "arquivo": "doctor_who_t01ep04.html",
+      "ocupante": "doctor_who_t01ep04.html",
+      "nome_ocupante": "Doctor Who - T1E4 - 🍿Clau",
+      "nome_novo": "Doctor Who - T1E4 – Episódio 4 - 🍿Clau",
+      "link_ocupante": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E04_57243.mp4",
+      "link_novo": "https://cdn3.playmycnvs.com/Doctor%20Who%20S01%20E04_57243.mp4"
+    },
+    {
+      "quando": "2026-12-27T17:16:58+00:00",
+      "tipo": "slot_ocupado",
+      "url": "",
+      "arquivo": "doctor_who_t01ep05.html",
+      "ocupante": "doctor_who_t01ep05.html",
+      "nome_ocupante": "Doctor Who - T1E5 - 🍿Clau",
+      "nome_novo": "Doctor Who - T1E5 – Episódio 5 - 🍿Clau",
+      "link_ocupante": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E05_57243.mp4",
+      "link_novo": "https://cdn3.playmycnvs.com/Doctor%20Who%20S01%20E05_57243.mp4"
+    },
+    {
+      "quando": "2026-12-27T17:17:13+00:00",
+      "tipo": "slot_ocupado",
+      "url": "",
+      "arquivo": "doctor_who_t01ep06.html",
+      "ocupante": "doctor_who_t01ep06.html",
+      "nome_ocupante": "Doctor Who - T1E6 - 🍿Clau",
+      "nome_novo": "Doctor Who - T1E6 – Episódio 6 - 🍿Clau",
+      "link_ocupante": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E06_57243.mp4",
+      "link_novo": "https://cdn3.playmycnvs.com/Doctor%20Who%20S01%20E06_57243.mp4"
+    },
+    {
+      "quando": "2026-12-27T17:17:28+00:00",
+      "tipo": "slot_ocupado",
+      "url": "",
+      "arquivo": "doctor_who_t01ep07.html",
+      "ocupante": "doctor_who_t01ep07.html",
+      "nome_ocupante": "Doctor Who - T1E7 - 🍿Clau",
+      "nome_novo": "Doctor Who - T1E7 – Episódio 7 - 🍿Clau",
+      "link_ocupante": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E07_57243.mp4",
+      "link_novo": "https://cdn3.playmycnvs.com/Doctor%20Who%20S01%20E07_57243.mp4"
+    },
+    {
+      "quando": "2026-12-27T17:17:43+00:00",
+      "tipo": "slot_ocupado",
+      "url": "",
+      "arquivo": "doctor_who_t01ep08.html",
+      "ocupante": "doctor_who_t01ep08.html",
+      "nome_ocupante": "Doctor Who - T1E8 - 🍿Clau",
+      "nome_novo": "Doctor Who - T1E8 – Episódio 8 - 🍿Clau",
+      "link_ocupante": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E08_57243.mp4",
+      "link_novo": "https://cdn3.playmycnvs.com/Doctor%20Who%20S01%20E08_57243.mp4"
+    },
+    {
+      "quando": "2026-12-27T17:17:58+00:00",
+      "tipo": "slot_ocupado",
+      "url": "",
+      "arquivo": "doctor_who_t01ep09.html",
+      "ocupante": "doctor_who_t01ep09.html",
+      "nome_ocupante": "Doctor Who - T1E9 - 🍿Clau",
+      "nome_novo": "Doctor Who - T1E9 – Episódio 9 - 🍿Clau",
+      "link_ocupante": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E09_57243.mp4",
+      "link_novo": "https://cdn3.playmycnvs.com/Doctor%20Who%20S01%20E09_57243.mp4"
+    },
+    {
+      "quando": "2026-12-27T17:18:13+00:00",
+      "tipo": "remapeamento_bloqueado",
+      "url": "",
+      "arquivo": "doctor_who_t01ep01.html",
+      "novo": "doctor_who_t02ep01.html",
+      "link": "https://cdn3.playmycnvs.com/Doctor%20Who%20S02%20E01_57243.mp4"
+    },
+    {
+      "quando": "2026-12-27T17:18:36+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2026/01/inix-skins-juventude-flor-da-pele.html",
+      "slug": "skins_juventude_a_flor_da_pele",
+      "problemas": [
+        "temporadas [7] existem em disco mas não foram achadas na página"
+      ],
+      "encontrado": {
+        "T1": 9,
+        "T2": 10
+      }
+    },
+    {
+      "quando": "2026-12-27T17:22:05+00:00",
+      "tipo": "remapeamento_bloqueado",
+      "url": "",
+      "arquivo": "grey_s_anatomy_t02ep25.html",
+      "novo": "grey_s_anatomy_t02ep02.html",
+      "link": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/1416/2x2.mp4"
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 236,
-      "ok": 56,
-      "429": 14,
+      "requisicoes": 102,
+      "ok": 102,
+      "429": 0,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 14,
+      "falhas_definitivas": 0,
       "html_invalido": 0,
-      "serie_inconsistente": 3,
-      "conflitos": 10,
-      "proxy_fallback": 14,
-      "proxy_hit": 11,
-      "proxmint_listas": 14,
+      "serie_inconsistente": 1,
+      "conflitos": 12,
+      "proxy_fallback": 0,
+      "proxy_hit": 0,
+      "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 643,
+      "skip_perfeito": 620,
       "feed_hit": 0,
-      "http_necessario": 27,
-      "playwright_skip": 14,
-      "episodios_tp_encontrados": 1516,
+      "http_necessario": 70,
+      "playwright_skip": 58,
+      "episodios_tp_encontrados": 744,
       "robo": "series",
-      "quando": "2026-12-27T17:00:16+00:00",
-      "duracao_min": 117.8
+      "quando": "2026-12-27T17:42:37+00:00",
+      "duracao_min": 40.7
     },
     "acumulado": {
-      "requisicoes": 397,
-      "ok": 185,
+      "requisicoes": 499,
+      "ok": 287,
       "429": 16,
       "5xx": 0,
       "retries": 0,
       "falhas_definitivas": 16,
       "html_invalido": 0,
-      "serie_inconsistente": 6,
-      "conflitos": 10,
+      "serie_inconsistente": 7,
+      "conflitos": 22,
       "proxy_fallback": 16,
       "proxy_hit": 12,
       "proxmint_listas": 16,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 1364,
+      "skip_perfeito": 1984,
       "feed_hit": 0,
-      "http_necessario": 83,
-      "playwright_skip": 69,
-      "episodios_tp_encontrados": 3092
+      "http_necessario": 153,
+      "playwright_skip": 127,
+      "episodios_tp_encontrados": 3836
     }
   }
 }
