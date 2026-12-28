@@ -334,52 +334,124 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T00:03:57+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-saga-crepusculo-eclipse-2010.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T00:05:57+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-nossos-tempos-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T00:07:27+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-mountainhead-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T00:09:48+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-pronto-falei-2018.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T00:11:19+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-quebrando-regras-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T00:12:48+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-crise-de-identidade-2023.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T00:14:18+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-zoe-minha-amiga-morta-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T00:15:49+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-viagem-de-formatura-mallorca-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T00:17:45+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-contra-o-tempo-2012.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 71,
-      "ok": 43,
-      "429": 7,
+      "requisicoes": 63,
+      "ok": 45,
+      "429": 9,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 7,
+      "falhas_definitivas": 9,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 7,
-      "proxy_hit": 7,
-      "pausas_evitadas": 98,
-      "http_realizados": 1,
+      "proxy_fallback": 9,
+      "proxy_hit": 9,
+      "pausas_evitadas": 97,
+      "http_realizados": 2,
       "playwright_skip": 11,
-      "proxmint_listas": 7,
+      "proxmint_listas": 9,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "multifilme_paginas": 0,
+      "multifilme_paginas": 2,
       "multifilme_arquivos": 0,
       "robo": "filmes",
-      "quando": "2026-12-27T23:53:58+00:00",
-      "duracao_min": 27.6
+      "quando": "2026-12-28T00:18:46+00:00",
+      "duracao_min": 23.6
     },
     "acumulado": {
-      "requisicoes": 1262,
-      "ok": 1072,
-      "429": 41,
+      "requisicoes": 1325,
+      "ok": 1117,
+      "429": 50,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 41,
+      "falhas_definitivas": 50,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 41,
-      "proxy_hit": 40,
-      "pausas_evitadas": 2942,
-      "http_realizados": 28,
-      "playwright_skip": 108,
-      "proxmint_listas": 41,
+      "proxy_fallback": 50,
+      "proxy_hit": 49,
+      "pausas_evitadas": 3039,
+      "http_realizados": 30,
+      "playwright_skip": 119,
+      "proxmint_listas": 50,
       "link_em_a_href": 15,
       "link_convertido_w2embed": 1,
-      "multifilme_paginas": 2,
+      "multifilme_paginas": 4,
       "multifilme_arquivos": 0
     }
   }
