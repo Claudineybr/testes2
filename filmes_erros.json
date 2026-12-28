@@ -750,52 +750,172 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:08:15+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/duologia-o-auto-da-compadecida.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:11:03+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/duologia-divertidamente.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:14:03+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/colega-monster-high.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:17:13+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/colecao-tinker-bell.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:18:18+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/duologia-homem-formiga.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:21:45+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/saga-missao-impossivel.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:24:55+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/quadrilogia-carga-explosiva.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:27:57+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/saga-mad-max.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:30:31+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/quadrilogia-thor.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:33:03+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/a-saga-dr-dolittle.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:35:35+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/a-serie-velozes-e-furiosos.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:39:14+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-hora-do-espanto-2-2013.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:42:11+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-o-filho-do-batman-2014.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:44:41+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-historias-assustadoras-para-contar.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:47:11+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-scooby-doo-e-o-monstro-do-lago.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 52,
-      "ok": 38,
-      "429": 4,
+      "requisicoes": 114,
+      "ok": 51,
+      "429": 15,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 4,
+      "falhas_definitivas": 15,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 4,
-      "proxy_hit": 4,
-      "pausas_evitadas": 98,
-      "http_realizados": 1,
-      "playwright_skip": 5,
-      "proxmint_listas": 4,
-      "link_em_a_href": 3,
-      "link_convertido_w2embed": 3,
-      "multifilme_paginas": 0,
+      "proxy_fallback": 15,
+      "proxy_hit": 15,
+      "pausas_evitadas": 85,
+      "http_realizados": 14,
+      "playwright_skip": 8,
+      "proxmint_listas": 15,
+      "link_em_a_href": 4,
+      "link_convertido_w2embed": 124,
+      "multifilme_paginas": 11,
       "multifilme_arquivos": 0,
       "robo": "filmes",
-      "quando": "2026-12-28T03:58:14+00:00",
-      "duracao_min": 18.2
+      "quando": "2026-12-28T04:49:12+00:00",
+      "duracao_min": 49.7
     },
     "acumulado": {
-      "requisicoes": 1909,
-      "ok": 1544,
-      "429": 93,
+      "requisicoes": 2023,
+      "ok": 1595,
+      "429": 108,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 93,
+      "falhas_definitivas": 108,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 93,
-      "proxy_hit": 92,
-      "pausas_evitadas": 4113,
-      "http_realizados": 45,
-      "playwright_skip": 191,
-      "proxmint_listas": 93,
-      "link_em_a_href": 19,
-      "link_convertido_w2embed": 4,
-      "multifilme_paginas": 4,
+      "proxy_fallback": 108,
+      "proxy_hit": 107,
+      "pausas_evitadas": 4198,
+      "http_realizados": 59,
+      "playwright_skip": 199,
+      "proxmint_listas": 108,
+      "link_em_a_href": 23,
+      "link_convertido_w2embed": 128,
+      "multifilme_paginas": 15,
       "multifilme_arquivos": 0
     }
   }
