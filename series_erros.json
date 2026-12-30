@@ -19,22 +19,6 @@
     },
     {
       "quando": "2026-12-28T00:23:07+00:00",
-      "tipo": "temporada_inferida",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-dr-stone.html",
-      "nova_temporada": 5,
-      "motivo": "episódio voltou a 1"
-    },
-    {
-      "quando": "2026-12-28T00:23:07+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-dr-stone.html",
-      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp4e08_56.html",
-      "numero_href": 8,
-      "numero_texto": 9,
-      "texto": "Episódio 9 - Light of Science"
-    },
-    {
-      "quando": "2026-12-28T00:23:07+00:00",
       "tipo": "serie_inconsistente",
       "url": "https://www.vini7xgrave.site/2025/06/inix-dr-stone.html",
       "slug": "dr_stone",
@@ -4736,6 +4720,20 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T16:31:08+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T16:39:26+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4760,27 +4758,27 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-30T08:30:49+00:00",
-      "duracao_min": 17.7
+      "quando": "2026-12-30T16:39:26+00:00",
+      "duracao_min": 17.5
     },
     "acumulado": {
-      "requisicoes": 2775,
-      "ok": 1306,
-      "429": 158,
+      "requisicoes": 2828,
+      "ok": 1338,
+      "429": 159,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 158,
+      "falhas_definitivas": 159,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 111,
-      "proxy_fallback": 158,
+      "proxy_fallback": 159,
       "proxy_hit": 113,
-      "proxmint_listas": 158,
+      "proxmint_listas": 159,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6696,
       "feed_hit": 0,
-      "http_necessario": 527,
+      "http_necessario": 528,
       "playwright_skip": 367,
       "episodios_tp_encontrados": 18474
     }
