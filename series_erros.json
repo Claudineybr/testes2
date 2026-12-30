@@ -2,28 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-28T00:22:45+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-shangri-la-frontier-2023.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp2e25_8.html",
-      "numero_href": 25,
-      "numero_texto": 50,
-      "texto": "Episódio 50 - O time A Anônimo (Idiota) e tempos conturbados"
-    },
-    {
-      "quando": "2026-12-28T00:22:45+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-shangri-la-frontier-2023.html",
-      "slug": "shangri_la_frontier",
-      "problemas": [
-        "T2: faltam episódios [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]"
-      ],
-      "encontrado": {
-        "T1": 25,
-        "T2": 25
-      }
-    },
-    {
       "quando": "2026-12-28T00:23:07+00:00",
       "tipo": "temporada_inferida",
       "url": "https://www.vini7xgrave.site/2025/06/inix-dr-stone.html",
@@ -4744,6 +4722,20 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T08:22:18+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T08:30:49+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4768,27 +4760,27 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-30T01:23:48+00:00",
-      "duracao_min": 17.2
+      "quando": "2026-12-30T08:30:49+00:00",
+      "duracao_min": 17.7
     },
     "acumulado": {
-      "requisicoes": 2722,
-      "ok": 1274,
-      "429": 157,
+      "requisicoes": 2775,
+      "ok": 1306,
+      "429": 158,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 157,
+      "falhas_definitivas": 158,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 111,
-      "proxy_fallback": 157,
+      "proxy_fallback": 158,
       "proxy_hit": 113,
-      "proxmint_listas": 157,
+      "proxmint_listas": 158,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6696,
       "feed_hit": 0,
-      "http_necessario": 526,
+      "http_necessario": 527,
       "playwright_skip": 367,
       "episodios_tp_encontrados": 18474
     }
