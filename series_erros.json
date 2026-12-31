@@ -2,45 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-28T00:23:07+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-dr-stone.html",
-      "slug": "dr_stone",
-      "problemas": [
-        "T4E2 aparece 2x com URLs diferentes",
-        "T4E3 aparece 2x com URLs diferentes",
-        "T4E4 aparece 2x com URLs diferentes",
-        "T4E5 aparece 2x com URLs diferentes",
-        "T4E6 aparece 2x com URLs diferentes",
-        "T4E7 aparece 2x com URLs diferentes",
-        "T4E8 aparece 2x com URLs diferentes",
-        "T4E9 aparece 2x com URLs diferentes",
-        "T4E10 aparece 2x com URLs diferentes",
-        "T4E11 aparece 2x com URLs diferentes"
-      ],
-      "encontrado": {
-        "T1": 24,
-        "T2": 11,
-        "T3": 11,
-        "T4": 22,
-        "T5": 1
-      }
-    },
-    {
-      "quando": "2026-12-28T00:24:36+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/06/arc-era-uma-vez-tp01ep22-2011.html7",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T00:35:03+00:00",
-      "tipo": "rate_limit",
-      "url": "https://marcosx7.blogspot.com/2025/06/arc-era-uma-vez-tp01ep22-2011.html7",
-      "serie": "https://www.vini7xgrave.site/2025/06/inix-era-uma-vezonce-upon-time-2011.html"
-    },
-    {
       "quando": "2026-12-28T00:35:03+00:00",
       "tipo": "rate_limit",
       "url": "https://www.vini7xgrave.site/2025/06/inix-era-uma-vezonce-upon-time-2011.html",
@@ -4732,52 +4693,74 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-31T03:03:00+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2026/03/inix-armazem-13-tp4ep20.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T03:04:14+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T03:14:30+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 53,
-      "ok": 32,
-      "429": 1,
+      "requisicoes": 58,
+      "ok": 35,
+      "429": 2,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 2,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
-      "proxy_hit": 0,
-      "proxmint_listas": 1,
+      "proxy_fallback": 2,
+      "proxy_hit": 1,
+      "proxmint_listas": 2,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 1,
-      "playwright_skip": 0,
+      "http_necessario": 4,
+      "playwright_skip": 3,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-30T22:34:50+00:00",
-      "duracao_min": 17.8
+      "quando": "2026-12-31T03:14:30+00:00",
+      "duracao_min": 21.4
     },
     "acumulado": {
-      "requisicoes": 2881,
-      "ok": 1370,
-      "429": 160,
+      "requisicoes": 2939,
+      "ok": 1405,
+      "429": 162,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 160,
+      "falhas_definitivas": 162,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 111,
-      "proxy_fallback": 160,
-      "proxy_hit": 113,
-      "proxmint_listas": 160,
+      "proxy_fallback": 162,
+      "proxy_hit": 114,
+      "proxmint_listas": 162,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6696,
       "feed_hit": 0,
-      "http_necessario": 529,
-      "playwright_skip": 367,
+      "http_necessario": 533,
+      "playwright_skip": 370,
       "episodios_tp_encontrados": 18474
     }
   }
