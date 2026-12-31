@@ -2,21 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-28T00:35:03+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-era-uma-vezonce-upon-time-2011.html",
-      "seguidos": 1
-    },
-    {
-      "quando": "2026-12-28T00:36:55+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/06/berserk-1-temporada-episodio-1.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp1e02_12.html",
-      "numero_href": 2,
-      "numero_texto": 3,
-      "texto": "Episódio 3. A Noite dos Milagres"
-    },
-    {
       "quando": "2026-12-28T00:36:55+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/06/berserk-1-temporada-episodio-1.html",
@@ -4715,51 +4700,65 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-31T10:12:43+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/01/inix-uma-familia-da-pesada-tp2e03.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T10:21:15+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/01/inix-uma-familia-da-pesada-tp2e03.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 58,
-      "ok": 35,
-      "429": 2,
+      "requisicoes": 53,
+      "ok": 32,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 2,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 2,
-      "proxy_hit": 1,
-      "proxmint_listas": 2,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 1,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 4,
-      "playwright_skip": 3,
+      "http_necessario": 1,
+      "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-31T03:14:30+00:00",
-      "duracao_min": 21.4
+      "quando": "2026-12-31T10:21:15+00:00",
+      "duracao_min": 17.7
     },
     "acumulado": {
-      "requisicoes": 2939,
-      "ok": 1405,
-      "429": 162,
+      "requisicoes": 2992,
+      "ok": 1437,
+      "429": 163,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 162,
+      "falhas_definitivas": 163,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 111,
-      "proxy_fallback": 162,
+      "proxy_fallback": 163,
       "proxy_hit": 114,
-      "proxmint_listas": 162,
+      "proxmint_listas": 163,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6696,
       "feed_hit": 0,
-      "http_necessario": 533,
+      "http_necessario": 534,
       "playwright_skip": 370,
       "episodios_tp_encontrados": 18474
     }
