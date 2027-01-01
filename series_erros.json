@@ -2,21 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-28T01:09:04+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-gatilho-2025.html",
-      "seguidos": 1
-    },
-    {
-      "quando": "2026-12-28T01:10:33+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e13_13.html",
-      "numero_href": 13,
-      "numero_texto": 15,
-      "texto": "Episódio 15 - O Mago de Diamond"
-    },
-    {
       "quando": "2026-12-28T01:10:33+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
@@ -4702,6 +4687,20 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
       "retentativa": true
+    },
+    {
+      "quando": "2027-01-01T12:12:54+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-01T12:21:01+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4726,27 +4725,27 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2027-01-01T04:11:56+00:00",
-      "duracao_min": 17.7
+      "quando": "2027-01-01T12:21:01+00:00",
+      "duracao_min": 17.2
     },
     "acumulado": {
-      "requisicoes": 3189,
-      "ok": 1555,
-      "429": 169,
+      "requisicoes": 3242,
+      "ok": 1587,
+      "429": 170,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 169,
+      "falhas_definitivas": 170,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 111,
-      "proxy_fallback": 169,
+      "proxy_fallback": 170,
       "proxy_hit": 117,
-      "proxmint_listas": 169,
+      "proxmint_listas": 170,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6696,
       "feed_hit": 0,
-      "http_necessario": 559,
+      "http_necessario": 560,
       "playwright_skip": 392,
       "episodios_tp_encontrados": 18474
     }
