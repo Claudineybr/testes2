@@ -2,20 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-28T01:00:22+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T01:09:04+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
-      "serie": "https://www.vini7xgrave.site/2025/09/inix-gatilho-2025.html"
-    },
-    {
       "quando": "2026-12-28T01:09:04+00:00",
       "tipo": "rate_limit",
       "url": "https://www.vini7xgrave.site/2025/09/inix-gatilho-2025.html",
@@ -4702,51 +4688,65 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2026/01/inix-suits-tp8e08.html",
       "retentativa": true
+    },
+    {
+      "quando": "2027-01-01T04:03:22+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-01T04:11:56+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 58,
-      "ok": 35,
-      "429": 2,
+      "requisicoes": 53,
+      "ok": 32,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 2,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 2,
-      "proxy_hit": 1,
-      "proxmint_listas": 2,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 1,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 4,
-      "playwright_skip": 3,
+      "http_necessario": 1,
+      "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-31T23:42:16+00:00",
-      "duracao_min": 21.4
+      "quando": "2027-01-01T04:11:56+00:00",
+      "duracao_min": 17.7
     },
     "acumulado": {
-      "requisicoes": 3136,
-      "ok": 1523,
-      "429": 168,
+      "requisicoes": 3189,
+      "ok": 1555,
+      "429": 169,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 168,
+      "falhas_definitivas": 169,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 111,
-      "proxy_fallback": 168,
+      "proxy_fallback": 169,
       "proxy_hit": 117,
-      "proxmint_listas": 168,
+      "proxmint_listas": 169,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6696,
       "feed_hit": 0,
-      "http_necessario": 558,
+      "http_necessario": 559,
       "playwright_skip": 392,
       "episodios_tp_encontrados": 18474
     }
