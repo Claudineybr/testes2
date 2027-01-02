@@ -5,24 +5,6 @@
       "quando": "2026-12-28T01:10:33+00:00",
       "tipo": "href_vs_texto",
       "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e26.html",
-      "numero_href": 26,
-      "numero_texto": 27,
-      "texto": "Episódio 27 - Luz"
-    },
-    {
-      "quando": "2026-12-28T01:10:33+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e29_13.html",
-      "numero_href": 29,
-      "numero_texto": 30,
-      "texto": "Episódio 30 - O Mago Espelho"
-    },
-    {
-      "quando": "2026-12-28T01:10:33+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
       "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e33.html",
       "numero_href": 33,
       "numero_texto": 31,
@@ -4697,6 +4679,20 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
       "retentativa": true
+    },
+    {
+      "quando": "2027-01-02T01:34:30+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T01:42:45+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4721,27 +4717,27 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2027-01-01T20:31:52+00:00",
-      "duracao_min": 18.0
+      "quando": "2027-01-02T01:42:45+00:00",
+      "duracao_min": 17.4
     },
     "acumulado": {
-      "requisicoes": 3295,
-      "ok": 1619,
-      "429": 171,
+      "requisicoes": 3348,
+      "ok": 1651,
+      "429": 172,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 171,
+      "falhas_definitivas": 172,
       "html_invalido": 0,
       "serie_inconsistente": 85,
       "conflitos": 111,
-      "proxy_fallback": 171,
+      "proxy_fallback": 172,
       "proxy_hit": 117,
-      "proxmint_listas": 171,
+      "proxmint_listas": 172,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 6696,
       "feed_hit": 0,
-      "http_necessario": 561,
+      "http_necessario": 562,
       "playwright_skip": 392,
       "episodios_tp_encontrados": 18474
     }
